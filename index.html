@@ -3,12 +3,12 @@
 <head><script type='text/javascript' nonce='06pq11yz0PkNrt+Xk0mUYQ==' src='https://contribution.usercontent.google.com/EdocebfwcoJTAMmeEkbsORZMBDW4tkb-_y11VY1c6B0EUy96vzp7OsCPp6XN8L8-Z7xWdB5xKP8Xs-xNq0afFAtO3YlExmprcHLohZqNgNFVfjedV96gJEINer4vU0T5mdymbeXrQBF6jEMoGrNy1t-p2Zs8aEhb-k40HIK_l4tun4_cJm4prKAKIwxFk3HeaplWD910rO_hxLQu0u4xAOoo73UrtHF7-qJ-KU6maQnvOxawNtbAH27BnjD9Xynr5dAdjNlyCgRT0pYQ1pamjejvb7VPfbLpiO2biJuvnxF1pLFUtxSdD8eqyOzYTpGWaGh9q2W_-bxukzvwsUcT-XuGE8U0Mt-e8r1FNHRx5kLmcpXEObU9TjMocWW_-oV1xahB0f3pz87pUcf1JDMtEVVE9qg2yXLWLOqTYrP9VhA4bbOXxS33twSx8o4CmL_P_3rBtDoa2J5ALlsUzTf-RblhaNN9nj4LHOaTXikgkeD9BW5gKXoIrrxjReqdzKFg3xSlgyhOdQ2S7lwQV3MoFFBwPTQwhsoBStBm0gknzQI3rPgT9-UcStb-GXz0RfirPJMusoUMBzlSw4HzVOFU_X-NMgztN59ebyQFmIukdr3ckh3nfuPilWLdu9TRYwH3ynhi_38GWl6U4R2W4RKrkzaX7-CjuQ8hl1SB_7Lye2w6HD4PQwKK5-3p-LEg0VMYOr1wsiFtL41o_eqUlR-O7YM1HlrG5c2kYAgK9z6ODvskkKuhScJ66K4'></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="application-name" content="FUBOSOL">
-<meta name="apple-mobile-web-app-title" content="FUBOSOL">
+<meta name="application-name" content="Fubosol AI">
+<meta name="apple-mobile-web-app-title" content="Fubosol AI">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="theme-color" content="#d91e79">
-<title>FUBOSOL</title>
+<title>Fubosol AI</title>
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
 <link rel="apple-touch-icon" sizes="192x192" href="icon-192.png">
 <link rel="manifest" href="manifest.json">
@@ -956,7 +956,7 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
   <div class="dialog" style="max-width:500px">
     <div class="dialog-head" style="display:flex;align-items:center;justify-content:space-between;gap:8px">
       <div>
-        <h2 id="whatsNewTitle">🆕 Neu in FUBOSOL</h2>
+        <h2 id="whatsNewTitle">🆕 Neu in Fubosol AI</h2>
         <p id="whatsNewSubtitle">App-Aktualisierung</p>
       </div>
       <button type="button" class="secondary" id="closeWhatsNewTopBtn" aria-label="Schließen">✕</button>
@@ -3268,7 +3268,7 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
  if(exportSettingsBtn){
    exportSettingsBtn.addEventListener('click',async()=>{
      const backupObj={
-       app:'FUBOSOL-AI',
+       app:'Fubosol-AI',
        v:1,
        fontPt:clampFontPt(docFontSizePtInput?docFontSizePtInput.value:docFontPt),
        defaultTechFirstName:(defaultTechFirstNameInput?defaultTechFirstNameInput.value:defaultTechFirstName).trim(),
@@ -3404,7 +3404,7 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
            'Content-Type':'application/json',
            'Authorization':'Bearer '+apiKey,
            'HTTP-Referer':window.location.origin||'https://fubosol.de',
-           'X-Title':'FUBOSOL Arbeitsbericht'
+           'X-Title':'Fubosol Arbeitsbericht'
          },
          body:JSON.stringify({
            model:orModelId,
@@ -3751,7 +3751,7 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
  function openWhatsNewModal(relObj){
    const rel=relObj||RELEASE_NOTES[0];
    if(!whatsNewModal||!rel)return;
-   if(whatsNewTitle)whatsNewTitle.textContent='🆕 Neu in FUBOSOL ('+rel.version+')';
+   if(whatsNewTitle)whatsNewTitle.textContent='🆕 Neu in Fubosol AI ('+rel.version+')';
    if(whatsNewSubtitle)whatsNewSubtitle.textContent='Version · '+rel.date;
    if(whatsNewBody){
      whatsNewBody.innerHTML='<div class="whatsnew-list">'+(rel.items||[]).map(it=>`
