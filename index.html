@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="de">
-<head><script type='text/javascript' nonce='H8dyd/bhSRq9SstfwJi2Hg==' src='https://contribution.usercontent.google.com/M-6EnasZRhsFm2mcPkJx0Wby0BIywU59InVEeNpnerUQgVaNzoFKwY-o3SBs6o_cbjM5BXuzj3AMFnXiqvcPJa28bzYsvcXWq3WmdhN5kmgFzvSeXNTS5hNEV2WtEXUIP_uhklJUgXhVcBbGka4powZdvLKwBIqbvd5nuWAq-ORRdn5OLfDOafOG4wvquLpcIvDp9u8UJArLnm5xRVfrwkdHPbFDKoZ_pHmr9YTtCA7NKdbn8d1-1dg1GKWYMFCNoJR4j1hqijzZnK2mbmr2pEgm0Cj4r97HNc9dtjQUmjUQKyYnjvOIvTBKcTlwwC8gonOp0PQ0Rt7DyAXQ1J9g8eod8UUS38GS_qbRZ_E23HPK8ebTzaWm8nfXUf9M_HLsBdJ0AtQXPHd4RrAtX-RRVIwfE1ldPHTod-Tde5cmvrJM7AdLFOBkelhX_wCK8ZQrn1OJKvQVfmrs-W_2oLvNctDWixbPpNvDtyZGHZVcZinJHFXt3rUVWvdOw2LRw8-pqtvTuY7oIpWlAFP_y_-Q8JmTkE3PjgmX0o9d2tjCv7TmbncgPloUiXg5xScNb3DGmuO6WNcPHXIyTdtxf9KjUNZQq_F8rhytKLzFDjhvkSH9r5cJ8Wkjftfx_AZBJ-12b4NnND7qSsb5QmuksKOJaj4AWvm5oQz5ok7Gv_9eOVbRsaAt0Iz3W1tzaZaWMgc14dU8ift8hZ0cvKFq65lY3GMJAfU8_ra7d2HKS9TP8YXNZVZhQiqlqozb'></script>
+<head><script type='text/javascript' nonce='IkEh7DPn7/vsqTCkHjHq5w==' src='https://contribution.usercontent.google.com/YhM1YJBshmxkfKvjXm3GYfstWAoYLEqMIk1ATmnKVqwGWgxBkh9c5-si4Zb_yjeUEzBE3sfdnl0Yqk6VipplC1hWGQNd4n4sPswx-4P9IbcIXF6ZQiJSoMlCUVfQjQDl03ALApstEKTlIqhS8TdxAieWonzbq2O9VXMMuW9_ZGs1fdz9r-_Wksiz8y1NloR4AT3w39JT3faT6MDeFRBjRCAl9iJH-U9Th_yMIOGlLsjINiUXwSvyFeOJu0M_FIXNsUe8fgFo37ODAbZnu3vaq_FJ9mEvoSZSQfWUen3fb1X-984rcIg3ZBzgVcacqPG__y-kqLPtZLrIajgSULl2N47U5Jnav7FQi3XdbyeRU63bDLvfmsAava4iSniEdFY5LkAr14X0jsbOxXYWuCgMVlaOuD2a_U2DomxDAgQFflEXhNLyd_VgaQ0cDTGfsTXiAA9AOvkeM3cJRNW8MeRthUp8kbx-Hrzi_oHxIeDm5_EmkqZd3Qrf8PK1qcMvM35v_zW3ESwWT6pwmkqTp0Qjz1ZI4fGvPU2zgGszhOS4466_-pOxYBB6NovYchNcr_anC5-MLCJVyc3ctPfDk9OeIlVYTV63CiFByOLZY8MDnwYfzpwbPiCQcUdnvqPpNWKJZmoWtiAnQY1qftw1mmMgtD_tCAimOScNpcsxZCh0r_Dq7j_NCc9O6EIzjN05HdfUB7XN57oRs_g0zpVzGYcnsGYOgDo9YdJZSNsimbfBnGaDdUKtrSW54wpp'></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="application-name" content="FUBOSOL">
@@ -5585,15 +5585,13 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
    );
    let fullRaw='';
    if(isAufmassTarget){
-     fullRaw=getActiveAufmassSheets().map(sh=>(sh.querySelector('.am-maindesc')?.value||'').trim()).filter(Boolean).join('
-');
+     fullRaw=getActiveAufmassSheets().map(sh=>(sh.querySelector('.am-maindesc')?.value||'').trim()).filter(Boolean).join('\n');
    }else if(isHeizungTarget){
      fullRaw=(activeEl.value||'').trim();
    }else{
      const p1=(workdescPage1.value||'').trim();
      const p2=(workdescPage2.value||'').trim();
-     fullRaw=[p1,p2].filter(Boolean).join('
-');
+     fullRaw=[p1,p2].filter(Boolean).join('\n');
    }
    if(!fullRaw){
      showToast('Bitte zuerst Text diktieren oder eingeben.');
@@ -5612,8 +5610,7 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
      '2. Strukturiere unordentliche oder verschachtelte Sätze logisch, streiche Füllwörter und Wiederholungen, aber erfinde KEINE Arbeiten, Messwerte oder Materialien hinzu, die nicht im Rohtext stehen.',
      '3. Behalte Aufzählungen (- oder 1., 2., 3.) und Zeilenumbrüche sinnvoll bei, damit der Text auf einem DIN-A4-Arbeitsbericht gut lesbar ist.',
      '4. Gib ausschließlich den fertigen deutschen Berichtstext zurück – ohne Einleitung, ohne Anführungszeichen, ohne Markdown-Fettschrift (**), ohne Kommentare.'
-   ].join('
-');
+   ].join('\n');
 
    try{
      let translated='';
