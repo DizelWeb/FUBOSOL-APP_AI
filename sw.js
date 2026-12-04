@@ -1,4 +1,4 @@
-const CACHE_NAME = 'fubosol-app-v3_Pro';
+const CACHE_NAME = 'fubosol-app-v4_Pro';
 const ASSETS = [
   './',
   './index.html',
