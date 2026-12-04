@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="de">
-<head><script type='text/javascript' nonce='ykawR8kqWpeDkeFcwBmQgg==' src='https://contribution.usercontent.google.com/xxRFqy9DYQW_m-riYv-rzFkDkaqpnVh1FPZqlytdPhEJACQmlMw1ZWQT5v_df8co1h7zGLAtP9Tt3PvVnEYG2s9zk_r98jixhCU0zSW1H60HnL80qQIMBtjzNznzXDlDnfuAZ2VeI-O5RtazAxzP1whz_zux1dK7rKi_a8tBbiLqTvP5lFaDb9uZ8t2gvhcuV4BQ_3tPkFT7KJbS-abZ_CWgz4xbwVcOtcwRjR3rRTimWTIccp7Ty3BWYFcmq16R11O_YxG43mQNP6bUU4LvgKaksQx1-3lRdc5dq9MCst0UN7L0a9M_qt4Adb6I_BhroYGZ5QP9UWX66AK8RuuRrbrM-8-tNNQdm61VSfPdqssuwA8Pq2ee9wRmcu7Yypd3bdbigdMIIueCPCYmzlUrH6bKVduEs-j9hlHMTxamayb1k3HLRcIAxjdunZEssZKjpBrGncmnH7k94b2RyZuVy5bwg9fdrqzI5cATy47UrdafcXTNB1GGYZTGMKQv7_XaBKsG3iXVaiHPS-cMbaazZ8ICw-bHgjv6-DuGbA1fyRakQEvQ0vyhdxllsOKmLhEZv0tRpwMlc76SSqX-DPpDuvesUY3IV3R_XgFVtZnRoKhfkVxQDVvvDmnDh9st8y1wAOxn2yvlePENWhQxl62-__YMU9NwYF-kjt7VGnpVyV2FAn2HKCrol-s3syqj_YyQwbbX-4EqHBOl2lxdw5BeQVveOGjGrjFHxkHPS7iAeYpypeAYs2DTIrwy'></script>
+<head><script type='text/javascript' nonce='H8dyd/bhSRq9SstfwJi2Hg==' src='https://contribution.usercontent.google.com/M-6EnasZRhsFm2mcPkJx0Wby0BIywU59InVEeNpnerUQgVaNzoFKwY-o3SBs6o_cbjM5BXuzj3AMFnXiqvcPJa28bzYsvcXWq3WmdhN5kmgFzvSeXNTS5hNEV2WtEXUIP_uhklJUgXhVcBbGka4powZdvLKwBIqbvd5nuWAq-ORRdn5OLfDOafOG4wvquLpcIvDp9u8UJArLnm5xRVfrwkdHPbFDKoZ_pHmr9YTtCA7NKdbn8d1-1dg1GKWYMFCNoJR4j1hqijzZnK2mbmr2pEgm0Cj4r97HNc9dtjQUmjUQKyYnjvOIvTBKcTlwwC8gonOp0PQ0Rt7DyAXQ1J9g8eod8UUS38GS_qbRZ_E23HPK8ebTzaWm8nfXUf9M_HLsBdJ0AtQXPHd4RrAtX-RRVIwfE1ldPHTod-Tde5cmvrJM7AdLFOBkelhX_wCK8ZQrn1OJKvQVfmrs-W_2oLvNctDWixbPpNvDtyZGHZVcZinJHFXt3rUVWvdOw2LRw8-pqtvTuY7oIpWlAFP_y_-Q8JmTkE3PjgmX0o9d2tjCv7TmbncgPloUiXg5xScNb3DGmuO6WNcPHXIyTdtxf9KjUNZQq_F8rhytKLzFDjhvkSH9r5cJ8Wkjftfx_AZBJ-12b4NnND7qSsb5QmuksKOJaj4AWvm5oQz5ok7Gv_9eOVbRsaAt0Iz3W1tzaZaWMgc14dU8ift8hZ0cvKFq65lY3GMJAfU8_ra7d2HKS9TP8YXNZVZhQiqlqozb'></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="application-name" content="FUBOSOL">
@@ -1124,25 +1124,53 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
       </div>
 
       <div class="settings-card">
-        <h3>✨ KI-Einstellungen (OpenRouter / Gemini / DeepSeek)</h3>
+        <h3>✨ KI-Einstellungen (Mehrere Anbieter &amp; eigene API-Keys)</h3>
         <div class="settings-row">
-          <label for="geminiApiKey">API-Key:</label>
-          <input type="password" id="geminiApiKey" placeholder="sk-or-v1-... / AIzaSy... / sk-..." autocomplete="off" style="width:min(100%,240px)">
-        </div>
-        <div class="settings-row">
-          <label for="geminiModel">Anbieter / Modell:</label>
-          <select id="geminiModel" style="width:min(100%,240px)">
-            <option value="openrouter" selected="">1. OpenRouter (Empfohlen: Text + Foto-Scan)</option>
-            <option value="gemini-2.5-flash">2. Google Gemini 2.5 Flash (Text + Foto-Scan)</option>
-            <option value="gemini-2.5-flash-lite">3. Google Gemini 2.5 Flash-Lite (sparsam)</option>
-            <option value="deepseek">4. DeepSeek Direkt (nur Text PL→DE)</option>
+          <label for="aiActiveProvider">Aktiver KI-Anbieter:</label>
+          <select id="aiActiveProvider" style="width:min(100%,240px)">
+            <option value="openrouter" selected="">1. OpenRouter (Universal: Text + Foto-Scan)</option>
+            <option value="gemini">2. Google AI Studio (Gemini: Text + Foto-Scan)</option>
+            <option value="deepseek">3. DeepSeek Direkt (nur Text PL→DE)</option>
           </select>
         </div>
-        <div class="settings-row" id="openrouterModelRow" style="display:flex">
-          <label for="openrouterModelId">OpenRouter Modell-ID:</label>
-          <input type="text" id="openrouterModelId" placeholder="google/gemini-2.5-flash" value="google/gemini-2.5-flash" style="width:min(100%,240px)">
+        <div class="settings-row" id="orPresetRow">
+          <label for="openrouterPresetSelect">OpenRouter Modell-Vorlage:</label>
+          <select id="openrouterPresetSelect" style="width:min(100%,240px)">
+            <option value="openrouter/auto">openrouter/auto (Universeller Auto-Router)</option>
+            <option value="google/gemini-3.8-flash" selected="">google/gemini-3.8-flash (Empfohlen: Foto + Text)</option>
+            <option value="google/gemini-4-hydrogen">google/gemini-4-hydrogen (Gemini 4 schnell &amp; stark)</option>
+            <option value="google/gemini-4-neon">google/gemini-4-neon (Gemini 4 Präzision)</option>
+            <option value="google/gemini-hydrogen-latest">google/gemini-hydrogen-latest (Immer aktuellste Hydrogen)</option>
+            <option value="custom">Eigene Modell-ID unten eingeben...</option>
+          </select>
         </div>
-        <p class="settings-note">Empfohlen: <strong>OpenRouter</strong> (<code>sk-or-v1-...</code>) mit <code>google/gemini-2.5-flash</code> – liest Handschrift auf Fotos extrem zuverlässig und kostet unter 0,1 Cent pro Seite. DeepSeek-Textmodelle unterstützen keine Bild-Uploads.</p>
+        <div class="settings-row" id="openrouterModelRow">
+          <label for="openrouterModelId">OpenRouter Modell-ID:</label>
+          <input type="text" id="openrouterModelId" placeholder="google/gemini-3.8-flash" value="google/gemini-3.8-flash" style="width:min(100%,240px)">
+        </div>
+        <div class="settings-row" id="geminiDirectModelRow" style="display:none">
+          <label for="geminiDirectModel">Google Gemini Modell:</label>
+          <select id="geminiDirectModel" style="width:min(100%,240px)">
+            <option value="gemini-3.8-flash" selected="">gemini-3.8-flash (Empfohlen)</option>
+            <option value="gemini-3.6-flash">gemini-3.6-flash</option>
+            <option value="gemini-3.1-flash-lite">gemini-3.1-flash-lite (sparsam)</option>
+            <option value="gemini-4-hydrogen">gemini-4-hydrogen</option>
+          </select>
+        </div>
+        <hr style="border:0;border-top:1px dashed #d1d5db;margin:8px 0">
+        <div class="settings-row">
+          <label for="openrouterApiKey">🔑 OpenRouter API-Key:</label>
+          <input type="password" id="openrouterApiKey" placeholder="sk-or-v1-..." autocomplete="off" style="width:min(100%,230px)">
+        </div>
+        <div class="settings-row">
+          <label for="geminiApiKey">🔑 Google Gemini API-Key:</label>
+          <input type="password" id="geminiApiKey" placeholder="AIzaSy..." autocomplete="off" style="width:min(100%,230px)">
+        </div>
+        <div class="settings-row">
+          <label for="deepseekApiKey">🔑 DeepSeek API-Key:</label>
+          <input type="password" id="deepseekApiKey" placeholder="sk-..." autocomplete="off" style="width:min(100%,230px)">
+        </div>
+        <p class="settings-note">Alle 3 API-Keys werden dauerhaft lokal gespeichert. Du kannst oben jederzeit zwischen den Anbietern wechseln. Tipp: <code>openrouter/auto</code> wählt auf OpenRouter automatisch ein verfügbares Modell.</p>
       </div>
 
       <div class="settings-card">
@@ -5177,9 +5205,13 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
    });
  }
 
- /* --- KI-Übersetzung & Fachredaktion PL -> DE (Gemini API BYOK) --- */
+ /* --- KI-Übersetzung & Formular-Scanner (Multi-Provider: OpenRouter / Gemini / DeepSeek) --- */
  const AI_KEY_STORAGE='fubosol_gemini_api_key_v1';
+ const AI_OR_KEY_STORAGE='fubosol_openrouter_api_key_v1';
+ const AI_DS_KEY_STORAGE='fubosol_deepseek_api_key_v1';
+ const AI_PROVIDER_STORAGE='fubosol_ai_provider_v1';
  const AI_MODEL_STORAGE='fubosol_gemini_model_v1';
+
  const aiTranslateBtn=document.getElementById('aiTranslateBtn');
  const settingsModal=document.getElementById('settingsModal');
  const openSettingsBtn=document.getElementById('openSettingsBtn');
@@ -5190,18 +5222,42 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
  const fontLinesPreview=document.getElementById('fontLinesPreview');
  const defaultTechFirstNameInput=document.getElementById('defaultTechFirstName');
  const defaultTechLastNameInput=document.getElementById('defaultTechLastName');
- const geminiApiKeyInput=document.getElementById('geminiApiKey');
- const geminiModelSelect=document.getElementById('geminiModel');
+
+ const aiActiveProviderSelect=document.getElementById('aiActiveProvider');
+ const orPresetRow=document.getElementById('orPresetRow');
+ const openrouterPresetSelect=document.getElementById('openrouterPresetSelect');
  const openrouterModelRow=document.getElementById('openrouterModelRow');
  const openrouterModelIdInput=document.getElementById('openrouterModelId');
+ const geminiDirectModelRow=document.getElementById('geminiDirectModelRow');
+ const geminiDirectModelSelect=document.getElementById('geminiDirectModel');
+ const openrouterApiKeyInput=document.getElementById('openrouterApiKey');
+ const geminiApiKeyInput=document.getElementById('geminiApiKey');
+ const deepseekApiKeyInput=document.getElementById('deepseekApiKey');
 
- function updateOpenrouterRowVisibility(){
-   if(!openrouterModelRow||!geminiModelSelect)return;
-   openrouterModelRow.style.display=(geminiModelSelect.value==='openrouter')?'flex':'none';
+ function updateAiProviderRowsVisibility(){
+   const prov=aiActiveProviderSelect?aiActiveProviderSelect.value:'openrouter';
+   if(orPresetRow)orPresetRow.style.display=(prov==='openrouter')?'flex':'none';
+   if(openrouterModelRow)openrouterModelRow.style.display=(prov==='openrouter')?'flex':'none';
+   if(geminiDirectModelRow)geminiDirectModelRow.style.display=(prov==='gemini')?'flex':'none';
  }
- if(geminiModelSelect){
-   geminiModelSelect.addEventListener('change',updateOpenrouterRowVisibility);
+ if(aiActiveProviderSelect){
+   aiActiveProviderSelect.addEventListener('change',updateAiProviderRowsVisibility);
  }
+ if(openrouterPresetSelect&&openrouterModelIdInput){
+   openrouterPresetSelect.addEventListener('change',()=>{
+     if(openrouterPresetSelect.value!=='custom'){
+       openrouterModelIdInput.value=openrouterPresetSelect.value;
+     }else{
+       openrouterModelIdInput.focus();
+     }
+   });
+   openrouterModelIdInput.addEventListener('input',()=>{
+     const cur=openrouterModelIdInput.value.trim();
+     const opts=[...openrouterPresetSelect.options].map(o=>o.value);
+     openrouterPresetSelect.value=opts.includes(cur)?cur:'custom';
+   });
+ }
+
  const exportSettingsBtn=document.getElementById('exportSettingsBtn');
  const toggleImportBoxBtn=document.getElementById('toggleImportBoxBtn');
  const importSettingsWrap=document.getElementById('importSettingsWrap');
@@ -5264,6 +5320,12 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
    }
  }
 
+ function normalizeLegacyOrModel(m){
+   const raw=(m||'').trim();
+   if(!raw||raw==='google/gemini-2.5-flash'||raw==='google/gemini-2.5-pro')return 'google/gemini-3.8-flash';
+   return raw;
+ }
+
  function loadUserSettings(){
    let cfg={};
    try{
@@ -5273,17 +5335,45 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
    const savedPt=cfg.fontPt!==undefined?cfg.fontPt:9.6;
    defaultTechFirstName=(cfg.defaultTechFirstName||'').trim();
    defaultTechLastName=(cfg.defaultTechLastName!==undefined?cfg.defaultTechLastName:(cfg.defaultTechnician||'')).trim();
-   const savedKey=(cfg.apiKey!==undefined?cfg.apiKey:(localStorage.getItem(AI_KEY_STORAGE)||'')).trim();
-   const savedModel=cfg.model||localStorage.getItem(AI_MODEL_STORAGE)||'openrouter';
-   const savedOrModel=(cfg.openrouterModel||'google/gemini-2.5-flash').trim();
+
+   // Migrate legacy single apiKey if present
+   const legacyKey=(cfg.apiKey!==undefined?cfg.apiKey:(localStorage.getItem(AI_KEY_STORAGE)||'')).trim();
+   let orKey=(cfg.openrouterApiKey!==undefined?cfg.openrouterApiKey:(localStorage.getItem(AI_OR_KEY_STORAGE)||'')).trim();
+   let gmKey=(cfg.geminiApiKey!==undefined?cfg.geminiApiKey:(localStorage.getItem(AI_KEY_STORAGE)||'')).trim();
+   let dsKey=(cfg.deepseekApiKey!==undefined?cfg.deepseekApiKey:(localStorage.getItem(AI_DS_KEY_STORAGE)||'')).trim();
+   if(legacyKey){
+     if(legacyKey.startsWith('sk-or-')&&!orKey)orKey=legacyKey;
+     else if(legacyKey.startsWith('AIza')&&!gmKey)gmKey=legacyKey;
+     else if(legacyKey.startsWith('sk-')&&!dsKey)dsKey=legacyKey;
+   }
+
+   let savedProvider=cfg.provider||localStorage.getItem(AI_PROVIDER_STORAGE)||'';
+   if(!savedProvider){
+     if(cfg.model==='deepseek')savedProvider='deepseek';
+     else if(cfg.model&&cfg.model.startsWith('gemini-')&&gmKey&&!orKey)savedProvider='gemini';
+     else savedProvider='openrouter';
+   }
+
+   const savedOrModel=normalizeLegacyOrModel(cfg.openrouterModel||'google/gemini-3.8-flash');
+   const savedGmModel=(cfg.geminiDirectModel||localStorage.getItem(AI_MODEL_STORAGE)||'gemini-3.8-flash').trim();
 
    if(docFontSizePtInput)docFontSizePtInput.value=clampFontPt(savedPt).toFixed(1);
    if(defaultTechFirstNameInput)defaultTechFirstNameInput.value=defaultTechFirstName;
    if(defaultTechLastNameInput)defaultTechLastNameInput.value=defaultTechLastName;
-   if(geminiApiKeyInput)geminiApiKeyInput.value=savedKey;
-   if(geminiModelSelect)geminiModelSelect.value=savedModel;
+   if(aiActiveProviderSelect)aiActiveProviderSelect.value=savedProvider;
+   if(openrouterApiKeyInput)openrouterApiKeyInput.value=orKey;
+   if(geminiApiKeyInput)geminiApiKeyInput.value=gmKey;
+   if(deepseekApiKeyInput)deepseekApiKeyInput.value=dsKey;
    if(openrouterModelIdInput)openrouterModelIdInput.value=savedOrModel;
-   updateOpenrouterRowVisibility();
+   if(openrouterPresetSelect){
+     const opts=[...openrouterPresetSelect.options].map(o=>o.value);
+     openrouterPresetSelect.value=opts.includes(savedOrModel)?savedOrModel:'custom';
+   }
+   if(geminiDirectModelSelect){
+     const gOpts=[...geminiDirectModelSelect.options].map(o=>o.value);
+     geminiDirectModelSelect.value=gOpts.includes(savedGmModel)?savedGmModel:'gemini-3.8-flash';
+   }
+   updateAiProviderRowsVisibility();
    applyDocumentFontSize(savedPt);
  }
 
@@ -5293,14 +5383,31 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
    const cleanPt=clampFontPt(cfg.fontPt);
    const cleanFirst=(cfg.defaultTechFirstName||'').trim();
    const cleanLast=(cfg.defaultTechLastName||'').trim();
-   const cleanKey=(cfg.apiKey||'').trim();
-   const cleanModel=cfg.model||'openrouter';
-   const cleanOrModel=(cfg.openrouterModel||'google/gemini-2.5-flash').trim()||'google/gemini-2.5-flash';
-   const payload={fontPt:cleanPt,defaultTechFirstName:cleanFirst,defaultTechLastName:cleanLast,apiKey:cleanKey,model:cleanModel,openrouterModel:cleanOrModel};
+   const cleanProvider=cfg.provider||'openrouter';
+   const cleanOrKey=(cfg.openrouterApiKey||'').trim();
+   const cleanGmKey=(cfg.geminiApiKey||'').trim();
+   const cleanDsKey=(cfg.deepseekApiKey||'').trim();
+   const cleanOrModel=normalizeLegacyOrModel(cfg.openrouterModel);
+   const cleanGmModel=(cfg.geminiDirectModel||'gemini-3.8-flash').trim();
+
+   const payload={
+     fontPt:cleanPt,
+     defaultTechFirstName:cleanFirst,
+     defaultTechLastName:cleanLast,
+     provider:cleanProvider,
+     openrouterApiKey:cleanOrKey,
+     geminiApiKey:cleanGmKey,
+     deepseekApiKey:cleanDsKey,
+     openrouterModel:cleanOrModel,
+     geminiDirectModel:cleanGmModel
+   };
    localStorage.setItem(SETTINGS_STORAGE_KEY,JSON.stringify(payload));
-   if(cleanKey)localStorage.setItem(AI_KEY_STORAGE,cleanKey);
-   else localStorage.removeItem(AI_KEY_STORAGE);
-   localStorage.setItem(AI_MODEL_STORAGE,cleanModel);
+   localStorage.setItem(AI_PROVIDER_STORAGE,cleanProvider);
+   if(cleanOrKey)localStorage.setItem(AI_OR_KEY_STORAGE,cleanOrKey); else localStorage.removeItem(AI_OR_KEY_STORAGE);
+   if(cleanGmKey)localStorage.setItem(AI_KEY_STORAGE,cleanGmKey); else localStorage.removeItem(AI_KEY_STORAGE);
+   if(cleanDsKey)localStorage.setItem(AI_DS_KEY_STORAGE,cleanDsKey); else localStorage.removeItem(AI_DS_KEY_STORAGE);
+   localStorage.setItem(AI_MODEL_STORAGE,cleanGmModel);
+
    defaultTechFirstName=cleanFirst;
    defaultTechLastName=cleanLast;
    applyDocumentFontSize(cleanPt);
@@ -5308,6 +5415,18 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
    applyDefaultHeizungTechnicianIfEmpty(prevLast,true);
    applyDefaultLohnwocheNameIfEmpty(prevFull,true);
    saveDraft();
+ }
+
+ function getActiveAiCredentials(){
+   let cfg={};
+   try{const r=localStorage.getItem(SETTINGS_STORAGE_KEY);if(r)cfg=JSON.parse(r)||{}}catch(e){}
+   const provider=(aiActiveProviderSelect?aiActiveProviderSelect.value:(cfg.provider||'openrouter'))||'openrouter';
+   const orKey=(openrouterApiKeyInput?openrouterApiKeyInput.value:(cfg.openrouterApiKey||localStorage.getItem(AI_OR_KEY_STORAGE)||'')).trim();
+   const gmKey=(geminiApiKeyInput?geminiApiKeyInput.value:(cfg.geminiApiKey||localStorage.getItem(AI_KEY_STORAGE)||'')).trim();
+   const dsKey=(deepseekApiKeyInput?deepseekApiKeyInput.value:(cfg.deepseekApiKey||localStorage.getItem(AI_DS_KEY_STORAGE)||'')).trim();
+   const orModel=normalizeLegacyOrModel(openrouterModelIdInput?openrouterModelIdInput.value:cfg.openrouterModel);
+   const gmModel=(geminiDirectModelSelect?geminiDirectModelSelect.value:(cfg.geminiDirectModel||'gemini-3.8-flash')).trim();
+   return{provider,orKey,gmKey,dsKey,orModel,gmModel};
  }
 
  function openSettingsModal(){
@@ -5352,9 +5471,12 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
        fontPt:rawPt,
        defaultTechFirstName:defaultTechFirstNameInput?defaultTechFirstNameInput.value:'',
        defaultTechLastName:defaultTechLastNameInput?defaultTechLastNameInput.value:'',
-       apiKey:geminiApiKeyInput?geminiApiKeyInput.value:'',
-       model:geminiModelSelect?geminiModelSelect.value:'openrouter',
-       openrouterModel:openrouterModelIdInput?openrouterModelIdInput.value:'google/gemini-2.5-flash'
+       provider:aiActiveProviderSelect?aiActiveProviderSelect.value:'openrouter',
+       openrouterApiKey:openrouterApiKeyInput?openrouterApiKeyInput.value:'',
+       geminiApiKey:geminiApiKeyInput?geminiApiKeyInput.value:'',
+       deepseekApiKey:deepseekApiKeyInput?deepseekApiKeyInput.value:'',
+       openrouterModel:openrouterModelIdInput?openrouterModelIdInput.value:'google/gemini-3.8-flash',
+       geminiDirectModel:geminiDirectModelSelect?geminiDirectModelSelect.value:'gemini-3.8-flash'
      });
      closeSettingsModal();
      showToast('⚙️ Einstellungen gespeichert ('+docFontPt.toFixed(1).replace('.',',')+' pt, max. '+PDF_MAX_LINES+' Zeilen).');
@@ -5363,18 +5485,22 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
 
  if(exportSettingsBtn){
    exportSettingsBtn.addEventListener('click',async()=>{
+     const creds=getActiveAiCredentials();
      const backupObj={
        app:'FUBOSOL-AI',
-       v:1,
+       v:2,
        fontPt:clampFontPt(docFontSizePtInput?docFontSizePtInput.value:docFontPt),
        defaultTechFirstName:(defaultTechFirstNameInput?defaultTechFirstNameInput.value:defaultTechFirstName).trim(),
        defaultTechLastName:(defaultTechLastNameInput?defaultTechLastNameInput.value:defaultTechLastName).trim(),
-       apiKey:(geminiApiKeyInput?geminiApiKeyInput.value:'').trim(),
-       model:geminiModelSelect?geminiModelSelect.value:'openrouter',
-       openrouterModel:(openrouterModelIdInput?openrouterModelIdInput.value:'google/gemini-2.5-flash').trim()
+       provider:creds.provider,
+       openrouterApiKey:creds.orKey,
+       geminiApiKey:creds.gmKey,
+       deepseekApiKey:creds.dsKey,
+       openrouterModel:creds.orModel,
+       geminiDirectModel:creds.gmModel
      };
      const ok=await copyToClipboard(JSON.stringify(backupObj));
-     showToast(ok?'📋 Backup-Code in die Zwischenablage kopiert!':'Kopieren fehlgeschlagen.');
+     showToast(ok?'📋 Backup-Code (inkl. aller API-Keys) in die Zwischenablage kopiert!':'Kopieren fehlgeschlagen.');
    });
  }
 
@@ -5400,10 +5526,29 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
        if(defaultTechFirstNameInput&&parsed.defaultTechFirstName!==undefined)defaultTechFirstNameInput.value=parsed.defaultTechFirstName;
        if(defaultTechLastNameInput&&parsed.defaultTechLastName!==undefined)defaultTechLastNameInput.value=parsed.defaultTechLastName;
        else if(defaultTechLastNameInput&&parsed.defaultTechnician!==undefined)defaultTechLastNameInput.value=parsed.defaultTechnician;
-       if(geminiApiKeyInput&&parsed.apiKey!==undefined)geminiApiKeyInput.value=parsed.apiKey;
-       if(geminiModelSelect&&parsed.model)geminiModelSelect.value=parsed.model;
-       if(openrouterModelIdInput&&parsed.openrouterModel)openrouterModelIdInput.value=parsed.openrouterModel;
-       updateOpenrouterRowVisibility();
+
+       if(aiActiveProviderSelect&&parsed.provider)aiActiveProviderSelect.value=parsed.provider;
+       if(openrouterApiKeyInput&&parsed.openrouterApiKey!==undefined)openrouterApiKeyInput.value=parsed.openrouterApiKey;
+       if(geminiApiKeyInput&&parsed.geminiApiKey!==undefined)geminiApiKeyInput.value=parsed.geminiApiKey;
+       if(deepseekApiKeyInput&&parsed.deepseekApiKey!==undefined)deepseekApiKeyInput.value=parsed.deepseekApiKey;
+       if(parsed.apiKey){
+         const k=String(parsed.apiKey).trim();
+         if(k.startsWith('sk-or-')&&openrouterApiKeyInput)openrouterApiKeyInput.value=k;
+         else if(k.startsWith('AIza')&&geminiApiKeyInput)geminiApiKeyInput.value=k;
+         else if(k.startsWith('sk-')&&deepseekApiKeyInput)deepseekApiKeyInput.value=k;
+       }
+       if(openrouterModelIdInput&&parsed.openrouterModel){
+         const nm=normalizeLegacyOrModel(parsed.openrouterModel);
+         openrouterModelIdInput.value=nm;
+         if(openrouterPresetSelect){
+           const opts=[...openrouterPresetSelect.options].map(o=>o.value);
+           openrouterPresetSelect.value=opts.includes(nm)?nm:'custom';
+         }
+       }
+       if(geminiDirectModelSelect&&parsed.geminiDirectModel){
+         geminiDirectModelSelect.value=parsed.geminiDirectModel;
+       }
+       updateAiProviderRowsVisibility();
        updateFontPreviewLabel(docFontSizePtInput.value);
        importSettingsInput.value='';
        importSettingsWrap.style.display='none';
@@ -5415,11 +5560,16 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
  }
 
  async function polishAndTranslateWorkDescWithAI(){
-   const apiKey=(localStorage.getItem(AI_KEY_STORAGE)||(geminiApiKeyInput?geminiApiKeyInput.value:'')).trim();
-   if(!apiKey){
+   const creds=getActiveAiCredentials();
+   const activeKey=(creds.provider==='openrouter')?creds.orKey:((creds.provider==='gemini')?creds.gmKey:creds.dsKey);
+   if(!activeKey){
      openSettingsModal();
-     setTimeout(()=>{if(geminiApiKeyInput)geminiApiKeyInput.focus()},80);
-     showToast('Bitte zuerst deinen Gemini API-Schlüssel in den Einstellungen eintragen.');
+     setTimeout(()=>{
+       if(creds.provider==='openrouter'&&openrouterApiKeyInput)openrouterApiKeyInput.focus();
+       else if(creds.provider==='gemini'&&geminiApiKeyInput)geminiApiKeyInput.focus();
+       else if(deepseekApiKeyInput)deepseekApiKeyInput.focus();
+     },80);
+     showToast('Bitte zuerst den API-Key für '+creds.provider.toUpperCase()+' in den Einstellungen eintragen.');
      return;
    }
 
@@ -5435,20 +5585,21 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
    );
    let fullRaw='';
    if(isAufmassTarget){
-     fullRaw=getActiveAufmassSheets().map(sh=>(sh.querySelector('.am-maindesc')?.value||'').trim()).filter(Boolean).join('\n');
+     fullRaw=getActiveAufmassSheets().map(sh=>(sh.querySelector('.am-maindesc')?.value||'').trim()).filter(Boolean).join('
+');
    }else if(isHeizungTarget){
      fullRaw=(activeEl.value||'').trim();
    }else{
      const p1=(workdescPage1.value||'').trim();
      const p2=(workdescPage2.value||'').trim();
-     fullRaw=[p1,p2].filter(Boolean).join('\n');
+     fullRaw=[p1,p2].filter(Boolean).join('
+');
    }
    if(!fullRaw){
      showToast('Bitte zuerst Text diktieren oder eingeben.');
      return;
    }
 
-   const model=(geminiModelSelect?geminiModelSelect.value:'openrouter')||'openrouter';
    const origBtnText=aiTranslateBtn.textContent;
    aiTranslateBtn.disabled=true;
    aiTranslateBtn.textContent='⏳ KI übersetzt...';
@@ -5461,66 +5612,22 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
      '2. Strukturiere unordentliche oder verschachtelte Sätze logisch, streiche Füllwörter und Wiederholungen, aber erfinde KEINE Arbeiten, Messwerte oder Materialien hinzu, die nicht im Rohtext stehen.',
      '3. Behalte Aufzählungen (- oder 1., 2., 3.) und Zeilenumbrüche sinnvoll bei, damit der Text auf einem DIN-A4-Arbeitsbericht gut lesbar ist.',
      '4. Gib ausschließlich den fertigen deutschen Berichtstext zurück – ohne Einleitung, ohne Anführungszeichen, ohne Markdown-Fettschrift (**), ohne Kommentare.'
-   ].join('\n');
-
-   function extractInteractionText(payload){
-     if(!payload)return '';
-     if(typeof payload.output_text==='string'&&payload.output_text.trim())return payload.output_text.trim();
-     const outputs=payload.outputs||payload.output;
-     if(Array.isArray(outputs)){
-       const parts=[];
-       for(const item of outputs){
-         if(typeof item==='string')parts.push(item);
-         else if(item&&typeof item.text==='string')parts.push(item.text);
-         else if(item&&Array.isArray(item.content)){
-           for(const c of item.content){
-             if(c&&typeof c.text==='string')parts.push(c.text);
-           }
-         }
-       }
-       const joined=parts.join('').trim();
-       if(joined)return joined;
-     }
-     if(Array.isArray(payload.steps)){
-       const stepParts=[];
-       for(const st of payload.steps){
-         if(st&&st.type==='model_output'){
-           if(typeof st.text==='string')stepParts.push(st.text);
-           else if(Array.isArray(st.content)){
-             for(const c of st.content){
-               if(c&&typeof c.text==='string')stepParts.push(c.text);
-             }
-           }else if(st.content&&typeof st.content.text==='string'){
-             stepParts.push(st.content.text);
-           }
-         }
-       }
-       const joinedSteps=stepParts.join('').trim();
-       if(joinedSteps)return joinedSteps;
-     }
-     if(payload.candidates&&payload.candidates[0]&&payload.candidates[0].content&&payload.candidates[0].content.parts){
-       return payload.candidates[0].content.parts.map(p=>p.text||'').join('').trim();
-     }
-     return '';
-   }
-
-   const useOpenRouter=(model==='openrouter'||apiKey.startsWith('sk-or-'));
-   const useDeepSeek=(model==='deepseek'||(!useOpenRouter&&apiKey.startsWith('sk-')));
-   const orModelId=((openrouterModelIdInput?openrouterModelIdInput.value:'')||'google/gemini-2.5-flash').trim();
+   ].join('
+');
 
    try{
      let translated='';
-     if(useOpenRouter){
+     if(creds.provider==='openrouter'){
        const orResp=await fetch('https://openrouter.ai/api/v1/chat/completions',{
          method:'POST',
          headers:{
            'Content-Type':'application/json',
-           'Authorization':'Bearer '+apiKey,
+           'Authorization':'Bearer '+creds.orKey,
            'HTTP-Referer':window.location.origin||'https://fubosol.de',
            'X-Title':'FUBOSOL Arbeitsbericht'
          },
          body:JSON.stringify({
-           model:orModelId,
+           model:creds.orModel,
            temperature:0.2,
            messages:[
              {role:'system',content:systemPrompt},
@@ -5537,12 +5644,12 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
        translated=(orData&&orData.choices&&orData.choices[0]&&orData.choices[0].message&&orData.choices[0].message.content)
          ?String(orData.choices[0].message.content).trim()
          :'';
-     }else if(useDeepSeek){
+     }else if(creds.provider==='deepseek'){
        const dsResp=await fetch('https://api.deepseek.com/chat/completions',{
          method:'POST',
          headers:{
            'Content-Type':'application/json',
-           'Authorization':'Bearer '+apiKey
+           'Authorization':'Bearer '+creds.dsKey
          },
          body:JSON.stringify({
            model:'deepseek-chat',
@@ -5563,8 +5670,7 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
          ?String(dsData.choices[0].message.content).trim()
          :'';
      }else{
-       const genModel=(model==='gemini-3.8-flash'||model==='gemini-3.1-flash-lite-preview')?'gemini-2.5-flash':model;
-       const genUrl='https://generativelanguage.googleapis.com/v1beta/models/'+encodeURIComponent(genModel)+':generateContent?key='+encodeURIComponent(apiKey);
+       const genUrl='https://generativelanguage.googleapis.com/v1beta/models/'+encodeURIComponent(creds.gmModel)+':generateContent?key='+encodeURIComponent(creds.gmKey);
        const resp=await fetch(genUrl,{
          method:'POST',
          headers:{'Content-Type':'application/json'},
@@ -5574,14 +5680,15 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
            generationConfig:{temperature:0.2}
          })
        });
-
        if(!resp.ok){
          const errData=await resp.json().catch(()=>({}));
-         const errMsg=(errData&&errData.error&&errData.error.message)?errData.error.message:('HTTP '+resp.status);
+         const errMsg=(errData&&errData.error&&errData.error.message)?errData.error.message:('Gemini HTTP '+resp.status);
          throw new Error(errMsg);
        }
        const data=await resp.json();
-       translated=extractInteractionText(data);
+       translated=(data&&data.candidates&&data.candidates[0]&&data.candidates[0].content&&data.candidates[0].content.parts)
+         ?data.candidates[0].content.parts.map(p=>p.text||'').join('').trim()
+         :'';
      }
      if(!translated)throw new Error('Leere Antwort von der KI erhalten.');
 
@@ -5708,19 +5815,19 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
 
  async function scanPaperFormFromImageFile(file){
    if(!file)return;
-   const apiKey=(localStorage.getItem(AI_KEY_STORAGE)||(geminiApiKeyInput?geminiApiKeyInput.value:'')).trim();
-   if(!apiKey){
-     openSettingsModal();
-     setTimeout(()=>{if(geminiApiKeyInput)geminiApiKeyInput.focus()},80);
-     showToast('Bitte zuerst deinen OpenRouter- oder Gemini-API-Key eintragen.');
+   const creds=getActiveAiCredentials();
+   if(creds.provider==='deepseek'){
+     alert('DeepSeek (deepseek-chat) unterstützt keine Bilder. Bitte in den Einstellungen (⚙️) auf „1. OpenRouter“ oder „2. Google AI Studio“ umschalten (dein DeepSeek-Key bleibt dabei gespeichert!).');
      return;
    }
-
-   const model=(geminiModelSelect?geminiModelSelect.value:'openrouter')||'openrouter';
-   const useOpenRouter=(model==='openrouter'||apiKey.startsWith('sk-or-'));
-   const useDeepSeek=(model==='deepseek'||(!useOpenRouter&&apiKey.startsWith('sk-')));
-   if(useDeepSeek){
-     alert('Das direkte DeepSeek-Textmodell (deepseek-chat) unterstützt keine Bilder. Bitte in den Einstellungen (⚙️) „1. OpenRouter“ mit „google/gemini-2.5-flash“ auswählen.');
+   const activeKey=(creds.provider==='openrouter')?creds.orKey:creds.gmKey;
+   if(!activeKey){
+     openSettingsModal();
+     setTimeout(()=>{
+       if(creds.provider==='openrouter'&&openrouterApiKeyInput)openrouterApiKeyInput.focus();
+       else if(geminiApiKeyInput)geminiApiKeyInput.focus();
+     },80);
+     showToast('Bitte zuerst deinen '+creds.provider.toUpperCase()+' API-Key eintragen.');
      return;
    }
 
@@ -5731,7 +5838,6 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
    }
 
    try{
-     // Compress to 1500px JPEG (sharp enough for handwriting, ~250-400 KB)
      const jpegDataUrl=await compressImageFileToJpeg(file,1500,0.85);
      const base64Only=jpegDataUrl.split(',')[1];
 
@@ -5770,30 +5876,33 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
      ].join('\n');
 
      let rawModelOutput='';
-     if(useOpenRouter){
-       const orModelId=((openrouterModelIdInput?openrouterModelIdInput.value:'')||'google/gemini-2.5-flash').trim();
+     if(creds.provider==='openrouter'){
+       const reqBody={
+         model:creds.orModel,
+         temperature:0.1,
+         messages:[
+           {
+             role:'user',
+             content:[
+               {type:'text',text:visionPrompt},
+               {type:'image_url',image_url:{url:jpegDataUrl}}
+             ]
+           }
+         ]
+       };
+       // Only enforce json_object when not using openrouter/auto (since some routed models ignore response_format)
+       if(creds.orModel!=='openrouter/auto'){
+         reqBody.response_format={type:'json_object'};
+       }
        const resp=await fetch('https://openrouter.ai/api/v1/chat/completions',{
          method:'POST',
          headers:{
            'Content-Type':'application/json',
-           'Authorization':'Bearer '+apiKey,
+           'Authorization':'Bearer '+creds.orKey,
            'HTTP-Referer':window.location.origin||'https://fubosol.de',
            'X-Title':'FUBOSOL Formular-Scanner'
          },
-         body:JSON.stringify({
-           model:orModelId,
-           temperature:0.1,
-           response_format:{type:'json_object'},
-           messages:[
-             {
-               role:'user',
-               content:[
-                 {type:'text',text:visionPrompt},
-                 {type:'image_url',image_url:{url:jpegDataUrl}}
-               ]
-             }
-           ]
-         })
+         body:JSON.stringify(reqBody)
        });
        if(!resp.ok){
          const errData=await resp.json().catch(()=>({}));
@@ -5805,8 +5914,7 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
          ?String(data.choices[0].message.content)
          :'';
      }else{
-       const genModel=(model==='gemini-3.8-flash'||model==='gemini-3.1-flash-lite-preview')?'gemini-2.5-flash':model;
-       const genUrl='https://generativelanguage.googleapis.com/v1beta/models/'+encodeURIComponent(genModel)+':generateContent?key='+encodeURIComponent(apiKey);
+       const genUrl='https://generativelanguage.googleapis.com/v1beta/models/'+encodeURIComponent(creds.gmModel)+':generateContent?key='+encodeURIComponent(creds.gmKey);
        const resp=await fetch(genUrl,{
          method:'POST',
          headers:{'Content-Type':'application/json'},
@@ -5865,11 +5973,7 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
    });
  }
 
-
-
-
-
-  const dictationGuideModal=document.getElementById('dictationGuideModal');
+ const dictationGuideModal=document.getElementById('dictationGuideModal');
  const openDictationGuideBtn=document.getElementById('openDictationGuideBtn');
  const closeDictationGuideBtn=document.getElementById('closeDictationGuideBtn');
  const closeDictationGuideTopBtn=document.getElementById('closeDictationGuideTopBtn');
