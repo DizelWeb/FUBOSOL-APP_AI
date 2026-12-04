@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="de">
-<head><script type='text/javascript' nonce='pDbt14W7/xQosg9xA3P1ow==' src='https://contribution.usercontent.google.com/hEg45HQuenKeeEcnr-CKPQxxzQ_BoRLUa1-38ipuJRE9g1-QByUpNdUd_IdChz-eSc-SpLJU1Z9p5GmmoI2QUscrZ23UTs93Eou0VAfl77T8mxZArKk6qhGYrxe1EQlw7XJo_OaQ64UghF3PoWNqvV5sSmaSuQ-25eCdL1EToa02BsDRIsxUEXDen156UlPSBH2ajxj-TrqxbumWnegKHUK9omzHv_t1tUgBZTj3TXcjdSSWKdPSfPpbihZcYWOJPx_RZl5HsMQSxfbQUkelGDNuJ8VRTCWe32oYn8cYEcHT1QvJPxHTolT_ndxy_w5vX9TX2M9BdU7BlA57nKkpWG7r4jejOwPdRqZ-6ny2zLOxd2ujns8kPBSGGGE8tmHAY2KQdBTsqPoo1Ewwgumx5mZ8PhQG8mYeNKXSLCEjrFVp11FDtB-Y-4ISYlWz5TtJ2krw-MtEJxwh70D5W6ArfBloYHdZwUEZ1kq0zG5TYrELuh5PQ5m-6IoGG-zSffvAPJOrzt3r1LVw9aS7t5jTdFne8phV65NlmGjiinntSrU7AHw50_0NHl-r5-tCYpOa7u5rtYdrvBkSH231SFFtu7uJJNJhLYEHWCY_dQNQ9Sw1Oc7MddZBHfhBqUrg0SCayIeD_lNpBXJmfP-rgDV863-iL3KLqBcec0TTZLN3BQBvll3BaUxYFg6ApA6590YbblAHiAWihtFSt4siThTbNktY26IB9Y76VxzlJvPWYIJEJA1UwEgNzvG_'></script>
+<head><script type='text/javascript' nonce='ykawR8kqWpeDkeFcwBmQgg==' src='https://contribution.usercontent.google.com/xxRFqy9DYQW_m-riYv-rzFkDkaqpnVh1FPZqlytdPhEJACQmlMw1ZWQT5v_df8co1h7zGLAtP9Tt3PvVnEYG2s9zk_r98jixhCU0zSW1H60HnL80qQIMBtjzNznzXDlDnfuAZ2VeI-O5RtazAxzP1whz_zux1dK7rKi_a8tBbiLqTvP5lFaDb9uZ8t2gvhcuV4BQ_3tPkFT7KJbS-abZ_CWgz4xbwVcOtcwRjR3rRTimWTIccp7Ty3BWYFcmq16R11O_YxG43mQNP6bUU4LvgKaksQx1-3lRdc5dq9MCst0UN7L0a9M_qt4Adb6I_BhroYGZ5QP9UWX66AK8RuuRrbrM-8-tNNQdm61VSfPdqssuwA8Pq2ee9wRmcu7Yypd3bdbigdMIIueCPCYmzlUrH6bKVduEs-j9hlHMTxamayb1k3HLRcIAxjdunZEssZKjpBrGncmnH7k94b2RyZuVy5bwg9fdrqzI5cATy47UrdafcXTNB1GGYZTGMKQv7_XaBKsG3iXVaiHPS-cMbaazZ8ICw-bHgjv6-DuGbA1fyRakQEvQ0vyhdxllsOKmLhEZv0tRpwMlc76SSqX-DPpDuvesUY3IV3R_XgFVtZnRoKhfkVxQDVvvDmnDh9st8y1wAOxn2yvlePENWhQxl62-__YMU9NwYF-kjt7VGnpVyV2FAn2HKCrol-s3syqj_YyQwbbX-4EqHBOl2lxdw5BeQVveOGjGrjFHxkHPS7iAeYpypeAYs2DTIrwy'></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="application-name" content="FUBOSOL">
@@ -389,7 +389,9 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
         <option value="lueftung_inbetriebnahme">Lüftungsanlage Inbetriebnahmeprotokoll</option>
       </select>
     </div>
-    <button type="button" class="toggle-menu-btn" id="toggleMenuBtn">▲ Menü ausblenden</button>
+    <button type="button" class="toggle-menu-btn" id="scanFormPhotoBtn" style="background:#fdf2f8;color:#b81466;border-color:#f5b8d8" title="Papierformular fotografieren und automatisch ausfüllen">📷 Foto-Scan</button>
+    <input type="file" id="scanFormPhotoInput" accept="image/*" style="display:none">
+    <button type="button" class="toggle-menu-btn" id="toggleMenuBtn">▲ Menü</button>
   </div>
   <div class="actions icon-actions">
     <button type="button" class="secondary icon-btn" id="clearSignatureBtn" title="Unterschrift löschen" aria-label="Unterschrift löschen">
@@ -1013,7 +1015,7 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
           <button type="button" class="step-btn" id="zoomPlusBtn" title="Dokument vergrößern (+5 %)" aria-label="Dokument vergrößern">+</button>
         </div>
       </div>
-      <button type="button" class="primary" id="saveLwHistoryOnlyBtn" style="display:none;height:30px;padding:0 11px;font-size:12px" title="Aktuellen Stand der Lohnwoche in der Historie sichern">💾 In Historie speichern</button>
+      <button type="button" class="primary" id="saveLwHistoryOnlyBtn" style="display:none;height:30px;padding:0 12px;font-size:12px;align-items:center;justify-content:center;text-align:center;line-height:1" title="Aktuellen Stand der Lohnwoche in der Historie sichern">💾 In Historie speichern</button>
     </div>
     <div>
       <label for="sigScale">Größe der Unterschrift: <strong id="scaleValue">100 %</strong></label>
@@ -1122,25 +1124,25 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
       </div>
 
       <div class="settings-card">
-        <h3>✨ KI-Einstellungen (Gemini / OpenRouter / DeepSeek)</h3>
+        <h3>✨ KI-Einstellungen (OpenRouter / Gemini / DeepSeek)</h3>
         <div class="settings-row">
           <label for="geminiApiKey">API-Key:</label>
-          <input type="password" id="geminiApiKey" placeholder="AIzaSy... / sk-or-... / sk-..." autocomplete="off" style="width:min(100%,240px)">
+          <input type="password" id="geminiApiKey" placeholder="sk-or-v1-... / AIzaSy... / sk-..." autocomplete="off" style="width:min(100%,240px)">
         </div>
         <div class="settings-row">
-          <label for="geminiModel">Modell:</label>
+          <label for="geminiModel">Anbieter / Modell:</label>
           <select id="geminiModel" style="width:min(100%,240px)">
-            <option value="gemini-3.8-flash" selected="">1. Gemini 3.8 Flash (schnell)</option>
-            <option value="gemini-3.1-flash-lite-preview">2. Gemini 3.1 Flash-Lite (sparsam)</option>
-            <option value="openrouter">3. OpenRouter (beliebiges Modell)</option>
-            <option value="deepseek">4. DeepSeek (deepseek-chat)</option>
+            <option value="openrouter" selected="">1. OpenRouter (Empfohlen: Text + Foto-Scan)</option>
+            <option value="gemini-2.5-flash">2. Google Gemini 2.5 Flash (Text + Foto-Scan)</option>
+            <option value="gemini-2.5-flash-lite">3. Google Gemini 2.5 Flash-Lite (sparsam)</option>
+            <option value="deepseek">4. DeepSeek Direkt (nur Text PL→DE)</option>
           </select>
         </div>
-        <div class="settings-row" id="openrouterModelRow" style="display:none">
+        <div class="settings-row" id="openrouterModelRow" style="display:flex">
           <label for="openrouterModelId">OpenRouter Modell-ID:</label>
-          <input type="text" id="openrouterModelId" placeholder="google/gemini-3.8-flash" value="google/gemini-3.8-flash" style="width:min(100%,240px)">
+          <input type="text" id="openrouterModelId" placeholder="google/gemini-2.5-flash" value="google/gemini-2.5-flash" style="width:min(100%,240px)">
         </div>
-        <p class="settings-note">Unterstützt Google Gemini (<code>AIzaSy...</code>), OpenRouter (<code>sk-or-...</code> + Modell-ID) sowie direktes DeepSeek API (<code>sk-...</code>). Alles wird nur lokal im Browser gespeichert.</p>
+        <p class="settings-note">Empfohlen: <strong>OpenRouter</strong> (<code>sk-or-v1-...</code>) mit <code>google/gemini-2.5-flash</code> – liest Handschrift auf Fotos extrem zuverlässig und kostet unter 0,1 Cent pro Seite. DeepSeek-Textmodelle unterstützen keine Bild-Uploads.</p>
       </div>
 
       <div class="settings-card">
@@ -1395,6 +1397,7 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
    }
    aufmassWrap.appendChild(sheet);
    if(ta&&typeof bindKeyboardVoiceCommands==='function')bindKeyboardVoiceCommands(ta);
+   if(ta&&typeof bindSmartListHandlers==='function')bindSmartListHandlers(ta);
    sheet.querySelectorAll('[data-date-field="true"]').forEach(bindDatePickerField);
    attachAufmassSheetEvents(sheet,pageIndex1Based);
    return sheet;
@@ -1886,7 +1889,7 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
  if(topHeader&&toggleMenuBtn){
    toggleMenuBtn.addEventListener('click',()=>{
      const collapsed=topHeader.classList.toggle('collapsed');
-     toggleMenuBtn.textContent=collapsed?'▼ Menü anzeigen':'▲ Menü ausblenden';
+     toggleMenuBtn.textContent=collapsed?'▼ Menü':'▲ Menü';
    });
  }
 
@@ -1949,14 +1952,32 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
 
  function wrapLine(text,maxChars){
    if(!text)return [''];
-   const words=text.split(/\s+/);const out=[];let line='';
+   const bulletMatch=text.match(/^(\s*(?:\d+\.|-|•)\s+)(.*)$/);
+   const prefix=bulletMatch?bulletMatch[1]:'';
+   const indent=prefix?' '.repeat(prefix.length):'';
+   const body=bulletMatch?bulletMatch[2]:text;
+   if(!body.trim())return [text];
+   const words=body.trim().split(/\s+/);
+   const out=[];
+   let line=prefix;
    for(const word of words){
-     if(word.length>maxChars){
-       if(line){out.push(line);line=''}
-       for(let i=0;i<word.length;i+=maxChars)out.push(word.slice(i,i+maxChars));
-     }else if(!line){line=word}
-     else if((line+' '+word).length<=maxChars){line+=' '+word}
-     else{out.push(line);line=word}
+     const curIndent=(out.length===0)?prefix:indent;
+     const avail=Math.max(8,maxChars-curIndent.length);
+     if(word.length>avail){
+       if(line.trim()){out.push(line);line=indent}
+       for(let i=0;i<word.length;i+=avail){
+         const chunk=word.slice(i,i+avail);
+         if(i+avail<word.length){out.push((out.length===0&&line===prefix?prefix:indent)+chunk);line=indent}
+         else{line=(out.length===0&&line===prefix?prefix:indent)+chunk}
+       }
+     }else if(line===curIndent){
+       line=curIndent+word;
+     }else if((line+' '+word).length<=maxChars){
+       line+=' '+word;
+     }else{
+       out.push(line);
+       line=indent+word;
+     }
    }
    if(line)out.push(line);
    return out.length?out:[''];
@@ -2514,7 +2535,7 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
        </div>
        <div class="photo-crop-bar">
          <span class="photo-crop-hint" data-photo-zoom-lbl="${p.id}">🔍 ${Math.round(cz*100)}%</span>
-         <input type="range" min="100" max="250" step="5" value="${Math.round(cz*100)}" data-photo-zoom="${p.id}" aria-label="Foto Zoom">
+         <input type="range" min="100" max="350" step="5" value="${Math.round(cz*100)}" data-photo-zoom="${p.id}" aria-label="Foto Zoom">
          <button type="button" class="photo-mini-btn" data-photo-rot="${p.id}" title="Bild um 90° drehen">↻ 90°</button>
          <button type="button" class="photo-mini-btn" data-photo-reset-crop="${p.id}" title="Ausschnitt zurücksetzen">↺</button>
        </div>
@@ -2617,7 +2638,7 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
        if(curPts.length>=2&&pinchState&&pinchState.boxId===id){
          const [a,b]=[curPts[0][1],curPts[1][1]];
          const curDist=Math.max(10,Math.hypot(b.x-a.x,b.y-a.y));
-         const nextZoom=Math.max(1,Math.min(2.5,Math.round((pinchState.startZoom*(curDist/pinchState.startDist))*20)/20));
+         const nextZoom=Math.max(1,Math.min(3.5,Math.round((pinchState.startZoom*(curDist/pinchState.startDist))*20)/20));
          item.cropZoom=nextZoom;
          const curMidX=(a.x+b.x)/2,curMidY=(a.y+b.y)/2;
          const maxPan=Math.max(15,(nextZoom-1)*55);
@@ -2682,7 +2703,7 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
      if(zInp){
        const item=reportPhotos.find(x=>x.id===zInp.dataset.photoZoom);
        if(item){
-         item.cropZoom=Math.max(1,Math.min(2.5,(Number(zInp.value)||100)/100));
+         item.cropZoom=Math.max(1,Math.min(3.5,(Number(zInp.value)||100)/100));
          const imgEl=photoListEl.querySelector('[data-photo-pan-img="'+item.id+'"]');
          if(imgEl)imgEl.style.transform=`translate(${item.cropX||0}%,${item.cropY||0}%) scale(${item.cropZoom})`;
          const hintEl=zInp.parentElement?.querySelector('.photo-crop-hint');
@@ -4833,6 +4854,97 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
    return t;
  }
 
+ function computeSmartListContinuation(before){
+   const lastNl=before.lastIndexOf('\n');
+   const currentLine=before.slice(lastNl+1);
+   const trimmedRight=currentLine.replace(/\s+$/,'');
+
+   // Any line ending with ":" (e.g. "Wartung:" or "1. Wartung:") -> next line starts with "- "
+   if(trimmedRight.endsWith(':')&&trimmedRight.length>1){
+     const leadMatch=currentLine.match(/^(\s*)/);
+     const lead=leadMatch?leadMatch[1]:'';
+     return{handled:true,newBefore:before,insert:'\n'+lead+'- '};
+   }
+
+   const numMatch=currentLine.match(/^(\s*)(\d+)\.\s*(.*)$/);
+   if(numMatch){
+     const lead=numMatch[1]||'';
+     const num=parseInt(numMatch[2],10);
+     const content=(numMatch[3]||'').trim();
+     if(!content){
+       return{handled:true,newBefore:before.slice(0,lastNl+1),insert:''};
+     }
+     return{handled:true,newBefore:before,insert:'\n'+lead+(num+1)+'. '};
+   }
+
+   const bulletMatch=currentLine.match(/^(\s*)-\s*(.*)$/);
+   if(bulletMatch){
+     const lead=bulletMatch[1]||'';
+     const content=(bulletMatch[2]||'').trim();
+     if(!content){
+       const prevLines=before.slice(0,Math.max(0,lastNl)).split('\n');
+       let prevNum=null;
+       for(let i=prevLines.length-1;i>=0;i--){
+         const mNum=prevLines[i].match(/^\s*(\d+)\.\s+\S/);
+         if(mNum){prevNum=parseInt(mNum[1],10);break}
+         if(!/^\s*-\s+/.test(prevLines[i])&&prevLines[i].trim()!=='')break;
+       }
+       const nextPrefix=(prevNum!==null)?((prevNum+1)+'. '):'';
+       return{handled:true,newBefore:before.slice(0,lastNl+1),insert:nextPrefix};
+     }
+     return{handled:true,newBefore:before,insert:'\n'+lead+'- '};
+   }
+
+   return{handled:false};
+ }
+
+ let lastSmartEnterTs=0;
+ function handleSmartListEnter(e){
+   if(e.key!=='Enter'||e.shiftKey||e.ctrlKey||e.altKey||e.metaKey)return;
+   const ta=e.target;
+   const val=ta.value||'';
+   const selStart=ta.selectionStart||0;
+   const selEnd=ta.selectionEnd||0;
+   if(selStart!==selEnd)return;
+   const before=val.slice(0,selStart);
+   const after=val.slice(selEnd);
+   const res=computeSmartListContinuation(before);
+   if(!res.handled)return;
+   e.preventDefault();
+   lastSmartEnterTs=Date.now();
+   ta.value=res.newBefore+res.insert+after;
+   const pos=res.newBefore.length+res.insert.length;
+   ta.setSelectionRange(pos,pos);
+   ta.dispatchEvent(new Event('input',{bubbles:true}));
+ }
+
+ function bindSmartListHandlers(ta){
+   if(!ta||ta.dataset.smartListBound==='1')return;
+   ta.dataset.smartListBound='1';
+   ta.addEventListener('keydown',handleSmartListEnter);
+   // Fallback for mobile soft keyboards that insert '\n' via input without firing keydown Enter
+   ta.addEventListener('input',(ev)=>{
+     if(Date.now()-lastSmartEnterTs<80)return;
+     const isLineBreak=(ev&&ev.inputType==='insertLineBreak')||(ev&&ev.data==='\n');
+     if(!isLineBreak)return;
+     const val=ta.value||'';
+     const sel=ta.selectionStart||0;
+     if(sel<=0||val[sel-1]!=='\n')return;
+     const beforeNewline=val.slice(0,sel-1);
+     const afterNewline=val.slice(sel);
+     const res=computeSmartListContinuation(beforeNewline);
+     if(!res.handled)return;
+     lastSmartEnterTs=Date.now();
+     ta.value=res.newBefore+res.insert+afterNewline;
+     const pos=res.newBefore.length+res.insert.length;
+     ta.setSelectionRange(pos,pos);
+     if(ta.classList.contains('am-maindesc'))enforceAufmassOverflow(true);
+     else enforcePage1Overflow(ta===workdescPage1);
+     saveDraft();
+   });
+ }
+ [workdescPage1,workdescPage2,amMainDesc,amMainDesc2].forEach(bindSmartListHandlers);
+
  function bindKeyboardVoiceCommands(ta){
    if(!ta||ta.dataset.kbVoiceBound==='1')return;
    ta.dataset.kbVoiceBound='1';
@@ -5162,8 +5274,8 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
    defaultTechFirstName=(cfg.defaultTechFirstName||'').trim();
    defaultTechLastName=(cfg.defaultTechLastName!==undefined?cfg.defaultTechLastName:(cfg.defaultTechnician||'')).trim();
    const savedKey=(cfg.apiKey!==undefined?cfg.apiKey:(localStorage.getItem(AI_KEY_STORAGE)||'')).trim();
-   const savedModel=cfg.model||localStorage.getItem(AI_MODEL_STORAGE)||'gemini-3.8-flash';
-   const savedOrModel=(cfg.openrouterModel||'google/gemini-3.8-flash').trim();
+   const savedModel=cfg.model||localStorage.getItem(AI_MODEL_STORAGE)||'openrouter';
+   const savedOrModel=(cfg.openrouterModel||'google/gemini-2.5-flash').trim();
 
    if(docFontSizePtInput)docFontSizePtInput.value=clampFontPt(savedPt).toFixed(1);
    if(defaultTechFirstNameInput)defaultTechFirstNameInput.value=defaultTechFirstName;
@@ -5182,8 +5294,8 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
    const cleanFirst=(cfg.defaultTechFirstName||'').trim();
    const cleanLast=(cfg.defaultTechLastName||'').trim();
    const cleanKey=(cfg.apiKey||'').trim();
-   const cleanModel=cfg.model||'gemini-3.8-flash';
-   const cleanOrModel=(cfg.openrouterModel||'google/gemini-3.8-flash').trim()||'google/gemini-3.8-flash';
+   const cleanModel=cfg.model||'openrouter';
+   const cleanOrModel=(cfg.openrouterModel||'google/gemini-2.5-flash').trim()||'google/gemini-2.5-flash';
    const payload={fontPt:cleanPt,defaultTechFirstName:cleanFirst,defaultTechLastName:cleanLast,apiKey:cleanKey,model:cleanModel,openrouterModel:cleanOrModel};
    localStorage.setItem(SETTINGS_STORAGE_KEY,JSON.stringify(payload));
    if(cleanKey)localStorage.setItem(AI_KEY_STORAGE,cleanKey);
@@ -5199,16 +5311,7 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
  }
 
  function openSettingsModal(){
-   const saveLwHistoryOnlyBtn=document.getElementById('saveLwHistoryOnlyBtn');
- if(saveLwHistoryOnlyBtn){
-   saveLwHistoryOnlyBtn.addEventListener('click',async()=>{
-     await recordPdfInHistory(null,null,1);
-     const histDet=document.getElementById('historyDetails');
-     if(histDet)histDet.open=true;
-     showToast('💾 Lohnwoche in der Historie gespeichert.');
-   });
- }
- loadUserSettings();
+   loadUserSettings();
    const isLw=(formSelector&&(formSelector.value==='lohnwoche'||formSelector.value==='heizung_wartung'));
    const fontCard=docFontSizePtInput?docFontSizePtInput.closest('.settings-card'):null;
    if(fontCard)fontCard.style.display=isLw?'none':'';
@@ -5250,8 +5353,8 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
        defaultTechFirstName:defaultTechFirstNameInput?defaultTechFirstNameInput.value:'',
        defaultTechLastName:defaultTechLastNameInput?defaultTechLastNameInput.value:'',
        apiKey:geminiApiKeyInput?geminiApiKeyInput.value:'',
-       model:geminiModelSelect?geminiModelSelect.value:'gemini-3.8-flash',
-       openrouterModel:openrouterModelIdInput?openrouterModelIdInput.value:'google/gemini-3.8-flash'
+       model:geminiModelSelect?geminiModelSelect.value:'openrouter',
+       openrouterModel:openrouterModelIdInput?openrouterModelIdInput.value:'google/gemini-2.5-flash'
      });
      closeSettingsModal();
      showToast('⚙️ Einstellungen gespeichert ('+docFontPt.toFixed(1).replace('.',',')+' pt, max. '+PDF_MAX_LINES+' Zeilen).');
@@ -5267,8 +5370,8 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
        defaultTechFirstName:(defaultTechFirstNameInput?defaultTechFirstNameInput.value:defaultTechFirstName).trim(),
        defaultTechLastName:(defaultTechLastNameInput?defaultTechLastNameInput.value:defaultTechLastName).trim(),
        apiKey:(geminiApiKeyInput?geminiApiKeyInput.value:'').trim(),
-       model:geminiModelSelect?geminiModelSelect.value:'gemini-3.8-flash',
-       openrouterModel:(openrouterModelIdInput?openrouterModelIdInput.value:'google/gemini-3.8-flash').trim()
+       model:geminiModelSelect?geminiModelSelect.value:'openrouter',
+       openrouterModel:(openrouterModelIdInput?openrouterModelIdInput.value:'google/gemini-2.5-flash').trim()
      };
      const ok=await copyToClipboard(JSON.stringify(backupObj));
      showToast(ok?'📋 Backup-Code in die Zwischenablage kopiert!':'Kopieren fehlgeschlagen.');
@@ -5345,7 +5448,7 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
      return;
    }
 
-   const model=(geminiModelSelect?geminiModelSelect.value:'gemini-3.8-flash')||'gemini-3.8-flash';
+   const model=(geminiModelSelect?geminiModelSelect.value:'openrouter')||'openrouter';
    const origBtnText=aiTranslateBtn.textContent;
    aiTranslateBtn.disabled=true;
    aiTranslateBtn.textContent='⏳ KI übersetzt...';
@@ -5403,7 +5506,7 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
 
    const useOpenRouter=(model==='openrouter'||apiKey.startsWith('sk-or-'));
    const useDeepSeek=(model==='deepseek'||(!useOpenRouter&&apiKey.startsWith('sk-')));
-   const orModelId=((openrouterModelIdInput?openrouterModelIdInput.value:'')||'google/gemini-3.8-flash').trim();
+   const orModelId=((openrouterModelIdInput?openrouterModelIdInput.value:'')||'google/gemini-2.5-flash').trim();
 
    try{
      let translated='';
@@ -5460,31 +5563,17 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
          ?String(dsData.choices[0].message.content).trim()
          :'';
      }else{
-       const interactionsUrl='https://generativelanguage.googleapis.com/v1beta/interactions?key='+encodeURIComponent(apiKey);
-       let resp=await fetch(interactionsUrl,{
+       const genModel=(model==='gemini-3.8-flash'||model==='gemini-3.1-flash-lite-preview')?'gemini-2.5-flash':model;
+       const genUrl='https://generativelanguage.googleapis.com/v1beta/models/'+encodeURIComponent(genModel)+':generateContent?key='+encodeURIComponent(apiKey);
+       const resp=await fetch(genUrl,{
          method:'POST',
          headers:{'Content-Type':'application/json'},
          body:JSON.stringify({
-           model:model,
-           system_instruction:systemPrompt,
-           input:fullRaw,
-           store:false,
-           generation_config:{temperature:0.2}
+           systemInstruction:{parts:[{text:systemPrompt}]},
+           contents:[{role:'user',parts:[{text:fullRaw}]}],
+           generationConfig:{temperature:0.2}
          })
        });
-
-       if(!resp.ok&&resp.status===404){
-         const genUrl='https://generativelanguage.googleapis.com/v1beta/models/'+encodeURIComponent(model)+':generateContent?key='+encodeURIComponent(apiKey);
-         resp=await fetch(genUrl,{
-           method:'POST',
-           headers:{'Content-Type':'application/json'},
-           body:JSON.stringify({
-             systemInstruction:{parts:[{text:systemPrompt}]},
-             contents:[{role:'user',parts:[{text:fullRaw}]}],
-             generationConfig:{temperature:0.2}
-           })
-         });
-       }
 
        if(!resp.ok){
          const errData=await resp.json().catch(()=>({}));
@@ -5526,6 +5615,256 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
  if(aiTranslateBtn){
    aiTranslateBtn.addEventListener('click',polishAndTranslateWorkDescWithAI);
  }
+
+ /* --- KI Formular-Scanner (Automatische Formularerkennung & Handschrift-OCR via Vision LLM) --- */
+ const scanFormPhotoBtn=document.getElementById('scanFormPhotoBtn');
+ const scanFormPhotoInput=document.getElementById('scanFormPhotoInput');
+
+ function extractCleanJsonObject(rawStr){
+   if(!rawStr)throw new Error('Leere Antwort vom KI-Modell.');
+   let cleaned=String(rawStr).trim();
+   cleaned=cleaned.replace(/^```(?:json)?\s*/i,'').replace(/\s*```$/,'').trim();
+   const firstBrace=cleaned.indexOf('{');
+   const lastBrace=cleaned.lastIndexOf('}');
+   if(firstBrace!==-1&&lastBrace>firstBrace){
+     cleaned=cleaned.slice(firstBrace,lastBrace+1);
+   }
+   return JSON.parse(cleaned);
+ }
+
+ function populateScannedFormIntoApp(parsed){
+   if(!parsed||typeof parsed!=='object'||!parsed.form_type){
+     throw new Error('Formulartyp konnte nicht eindeutig erkannt werden.');
+   }
+   const validTypes=new Set(['arbeitsbericht','lohnwoche','heizung_wartung','aufmass_material']);
+   const fType=validTypes.has(parsed.form_type)?parsed.form_type:'arbeitsbericht';
+   const fields=(parsed.fields&&typeof parsed.fields==='object')?parsed.fields:{};
+
+   formSelector.value=fType;
+   updateFormView();
+
+   if(fType==='arbeitsbericht'){
+     Object.entries(fields).forEach(([k,v])=>{
+       if(v===null||v===undefined)return;
+       const valStr=String(v).trim();
+       if(!valStr)return;
+       const el=getFieldOnPage1(k);
+       if(el)el.value=valStr;
+     });
+     for(let i=1;i<=6;i++){
+       const tEl=getFieldOnPage1('Arbeitszeit von-bis-'+i);
+       const hEl=getFieldOnPage1('Arbeitsstunden-'+i);
+       if(tEl&&tEl.value.trim()&&hEl&&!hEl.value.trim()){
+         applyTimeFieldUpdate(tEl,hEl,null);
+       }
+     }
+     syncPage2Fields();
+     enforcePage1Overflow(false);
+     applyDefaultTechnicianIfEmpty();
+   }else if(fType==='lohnwoche'){
+     Object.entries(fields).forEach(([k,v])=>{
+       if(v===null||v===undefined)return;
+       const valStr=String(v).trim();
+       if(!valStr)return;
+       const el=document.querySelector('[data-lw-field="'+k+'"]');
+       if(el){
+         if(k.startsWith('lw_von_')||k.startsWith('lw_bis_'))el.value=formatSingleTimeToken(valStr);
+         else el.value=valStr;
+       }
+     });
+     applyDefaultLohnwocheNameIfEmpty();
+     recalcLohnwocheTotals();
+   }else if(fType==='heizung_wartung'){
+     Object.entries(fields).forEach(([k,v])=>{
+       if(v===null||v===undefined)return;
+       const valStr=String(v).trim();
+       if(!valStr)return;
+       const el=sheetHeizung?sheetHeizung.querySelector('[data-hw-field="'+k+'"]'):null;
+       if(el)el.value=valStr;
+     });
+     for(let i=1;i<=3;i++){
+       const tEl=sheetHeizung?sheetHeizung.querySelector('[data-hw-field="Arbeitszeit von-bis-'+i+'"]'):null;
+       const hEl=sheetHeizung?sheetHeizung.querySelector('[data-hw-field="Arbeitsstunden-'+i+'"]'):null;
+       if(tEl&&tEl.value.trim()&&hEl&&!hEl.value.trim()){
+         applyTimeFieldUpdate(tEl,hEl,null);
+       }
+     }
+     applyDefaultHeizungTechnicianIfEmpty();
+   }else if(fType==='aufmass_material'){
+     Object.entries(fields).forEach(([k,v])=>{
+       if(v===null||v===undefined)return;
+       const valStr=String(v).trim();
+       if(!valStr)return;
+       const el=getAmFieldOnPage1(k);
+       if(el)el.value=valStr;
+     });
+     syncAufmassPage2Fields();
+     enforceAufmassOverflow(false);
+   }
+
+   saveDraft();
+   renderPdfHistory();
+ }
+
+ async function scanPaperFormFromImageFile(file){
+   if(!file)return;
+   const apiKey=(localStorage.getItem(AI_KEY_STORAGE)||(geminiApiKeyInput?geminiApiKeyInput.value:'')).trim();
+   if(!apiKey){
+     openSettingsModal();
+     setTimeout(()=>{if(geminiApiKeyInput)geminiApiKeyInput.focus()},80);
+     showToast('Bitte zuerst deinen OpenRouter- oder Gemini-API-Key eintragen.');
+     return;
+   }
+
+   const model=(geminiModelSelect?geminiModelSelect.value:'openrouter')||'openrouter';
+   const useOpenRouter=(model==='openrouter'||apiKey.startsWith('sk-or-'));
+   const useDeepSeek=(model==='deepseek'||(!useOpenRouter&&apiKey.startsWith('sk-')));
+   if(useDeepSeek){
+     alert('Das direkte DeepSeek-Textmodell (deepseek-chat) unterstützt keine Bilder. Bitte in den Einstellungen (⚙️) „1. OpenRouter“ mit „google/gemini-2.5-flash“ auswählen.');
+     return;
+   }
+
+   const origBtnLabel=scanFormPhotoBtn?scanFormPhotoBtn.textContent:'📷 Foto-Scan';
+   if(scanFormPhotoBtn){
+     scanFormPhotoBtn.disabled=true;
+     scanFormPhotoBtn.textContent='⏳ Analysiere...';
+   }
+
+   try{
+     // Compress to 1500px JPEG (sharp enough for handwriting, ~250-400 KB)
+     const jpegDataUrl=await compressImageFileToJpeg(file,1500,0.85);
+     const base64Only=jpegDataUrl.split(',')[1];
+
+     const visionPrompt=[
+       'Du bist ein präziser Dokumenten-Scanner für die deutsche SHK-/Klima-/Elektro-Fachfirma Fubosol Heiztechnik GmbH.',
+       'Analysiere das Foto dieses handschriftlich ausgefüllten Papierformulars.',
+       'SCHRITT 1: Erkenne anhand der Überschrift und Tabellenstruktur, welches der 4 Fubosol-Formulare abgebildet ist:',
+       '- "arbeitsbericht": Überschrift "Arbeits- und Regiebericht" (oben rechts: Rüstzeit, Fahrtkilometer, Fahrtpauschale; 6 Arbeitszeilen; großes Feld "Ausgeführte Arbeiten/Material"; unten: Arbeit erledigt / Neuer Termin erforderlich).',
+       '- "lohnwoche": Querformat-Stundenzettel mit Überschrift "Name" und "Lohnwoche vom ... bis ..." sowie 6 Tagesblöcken à 5 Zeilen (Datum, von, bis, davon Reisezeit, Std./Tag, wo gearbeitet?, mit wem?, darüber Arbeitsbericht, Abrechnungsvermerke).',
+       '- "heizung_wartung": Überschrift "Wartungs- und Regiebericht" (3 Arbeitszeilen; links Anlagendaten: Anlagenart, Baujahr, Hersteller, Typ, Leistung, Fabrik-Nr.; rechts Messtabelle Stufe 1 / Stufe 2: Abgastemperatur, O2, CO2, CO, ETA, Düse, Ionisationsspannung, Gas-/Öldruck; unten 8 Materialzeilen + Festgestellte Mängel).',
+       '- "aufmass_material": Überschrift "Aufmaß / Material" (oben Baustelle & Auftraggeber, darunter großes liniertes Beschreibungsfeld).',
+       '',
+       'SCHRITT 2: Extrahiere alle handschriftlich eingetragenen Werte in das passende JSON-Objekt. Regeln:',
+       '- Gib AUSSCHLIESSLICH gültiges JSON im Format {"form_type":"...","fields":{...}} zurück (kein Markdown, kein Kommentar).',
+       '- Lasse leere oder völlig unleserliche Felder weg (nicht raten!).',
+       '- Formatiere Daten im deutschen Format TT.MM.JJ (z. B. "04.12.26").',
+       '- Formatiere Uhrzeiten als HH:MM (z. B. "07:30") und Zeitspannen als "07:30-16:00".',
+       '- Korrigiere offensichtliche Rechtschreibfehler bei deutschen SHK-/Klima-Fachbegriffen behutsam, ohne Inhalte hinzuzufügen.',
+       '',
+       'Erlaubte Feldnamen in "fields" je nach form_type:',
+       '1) Für "arbeitsbericht":',
+       '   Baustelle-1, Baustelle-2, Baustelle-3, Auftraggeber-1, Auftraggeber-2, Auftraggeber-3, Rüstzeit, Fahrtkilometer, Fahrtpauschale Ja Nein ("Ja" oder "Nein"),',
+       '   Datum-1..Datum-6, Arbeitszeit von-bis-1..Arbeitszeit von-bis-6, Arbeitsstunden-1..Arbeitsstunden-6, Monteurzahl-1..Monteurzahl-6, Name des Monteurs-1..Name des Monteurs-6,',
+       '   Ausgeführte Arbeiten/Material (mehrzeiliger Text mit \n), Arbeit erledigt ("Ja" oder "Nein"), Neuer Termin erforderlich ("Ja" oder "Nein"), Ort, Datum Unterschrift.',
+       '2) Für "lohnwoche":',
+       '   lw_name, lw_vom, lw_bis, sowie für Zeilen r = 1..30 (Tag 1 = Zeilen 1..5, Tag 2 = 6..10, Tag 3 = 11..15, Tag 4 = 16..20, Tag 5 = 21..25, Tag 6 = 26..30):',
+       '   lw_date_r, lw_von_r, lw_bis_r, lw_reise_r, lw_row_hours_r (nur für r nicht durch 5 teilbar), lw_wo_r, lw_wem_r, lw_bericht_r, lw_vermerk_r.',
+       '3) Für "heizung_wartung":',
+       '   Baustelle-1..3, Auftraggeber-1..3, An- u. Abfahrt, Fahrtkilometer, Fahrtpauschale ("Ja" oder "Nein"),',
+       '   Datum-1..3, Arbeitszeit von-bis-1..3, Arbeitsstunden-1..3, Monteurzahl-1..3, Name des Monteurs-1..3,',
+       '   Anlagenart, Baujahr, Hersteller, Typ, Leistung, Fabrik-Nr-1, Fabrik-Nr-2,',
+       '   Mess-Abgastemperatur-1, Mess-Abgastemperatur-2, Mess-O2-1, Mess-O2-2, Mess-CO2-1, Mess-CO2-2, Mess-CO-1, Mess-CO-2, Mess-ETA-1, Mess-ETA-2, Mess-Düse-1, Mess-Düse-2, Mess-Ionisationsspannung-1, Mess-Ionisationsspannung-2, Mess-Gas-/Öldruck-1, Mess-Gas-/Öldruck-2,',
+       '   Mat-Anzahl-1..8, Mat-Beschreibung-1..8, Maengel-1..3, Ort, Datum Unterschrift.',
+       '4) Für "aufmass_material":',
+       '   Baustelle-1..3, Auftraggeber-1..3, AufmassMaterialText (mehrzeiliger Text mit \n), Ort, Datum Unterschrift.'
+     ].join('\n');
+
+     let rawModelOutput='';
+     if(useOpenRouter){
+       const orModelId=((openrouterModelIdInput?openrouterModelIdInput.value:'')||'google/gemini-2.5-flash').trim();
+       const resp=await fetch('https://openrouter.ai/api/v1/chat/completions',{
+         method:'POST',
+         headers:{
+           'Content-Type':'application/json',
+           'Authorization':'Bearer '+apiKey,
+           'HTTP-Referer':window.location.origin||'https://fubosol.de',
+           'X-Title':'FUBOSOL Formular-Scanner'
+         },
+         body:JSON.stringify({
+           model:orModelId,
+           temperature:0.1,
+           response_format:{type:'json_object'},
+           messages:[
+             {
+               role:'user',
+               content:[
+                 {type:'text',text:visionPrompt},
+                 {type:'image_url',image_url:{url:jpegDataUrl}}
+               ]
+             }
+           ]
+         })
+       });
+       if(!resp.ok){
+         const errData=await resp.json().catch(()=>({}));
+         const errMsg=(errData&&errData.error&&errData.error.message)?errData.error.message:('OpenRouter HTTP '+resp.status);
+         throw new Error(errMsg);
+       }
+       const data=await resp.json();
+       rawModelOutput=(data&&data.choices&&data.choices[0]&&data.choices[0].message&&data.choices[0].message.content)
+         ?String(data.choices[0].message.content)
+         :'';
+     }else{
+       const genModel=(model==='gemini-3.8-flash'||model==='gemini-3.1-flash-lite-preview')?'gemini-2.5-flash':model;
+       const genUrl='https://generativelanguage.googleapis.com/v1beta/models/'+encodeURIComponent(genModel)+':generateContent?key='+encodeURIComponent(apiKey);
+       const resp=await fetch(genUrl,{
+         method:'POST',
+         headers:{'Content-Type':'application/json'},
+         body:JSON.stringify({
+           contents:[{
+             role:'user',
+             parts:[
+               {text:visionPrompt},
+               {inline_data:{mime_type:'image/jpeg',data:base64Only}}
+             ]
+           }],
+           generationConfig:{
+             temperature:0.1,
+             response_mime_type:'application/json'
+           }
+         })
+       });
+       if(!resp.ok){
+         const errData=await resp.json().catch(()=>({}));
+         const errMsg=(errData&&errData.error&&errData.error.message)?errData.error.message:('Gemini HTTP '+resp.status);
+         throw new Error(errMsg);
+       }
+       const data=await resp.json();
+       rawModelOutput=(data&&data.candidates&&data.candidates[0]&&data.candidates[0].content&&data.candidates[0].content.parts)
+         ?data.candidates[0].content.parts.map(p=>p.text||'').join('')
+         :'';
+     }
+
+     const parsed=extractCleanJsonObject(rawModelOutput);
+     populateScannedFormIntoApp(parsed);
+     const formNames={
+       arbeitsbericht:'Arbeits- und Regiebericht',
+       lohnwoche:'Lohnwoche / Stundennachweis',
+       heizung_wartung:'Heizungsanlage Wartungsprotokoll',
+       aufmass_material:'Aufmaß / Material'
+     };
+     showToast('✅ Erkannt: '+(formNames[parsed.form_type]||parsed.form_type)+' – Felder ausgefüllt!');
+   }catch(err){
+     alert('Formular-Scan fehlgeschlagen: '+(err&&err.message?err.message:'Unbekannter Fehler'));
+   }finally{
+     if(scanFormPhotoBtn){
+       scanFormPhotoBtn.disabled=false;
+       scanFormPhotoBtn.textContent=origBtnLabel;
+     }
+   }
+ }
+
+ if(scanFormPhotoBtn&&scanFormPhotoInput){
+   scanFormPhotoBtn.addEventListener('click',()=>{
+     scanFormPhotoInput.value='';
+     scanFormPhotoInput.click();
+   });
+   scanFormPhotoInput.addEventListener('change',()=>{
+     const f=scanFormPhotoInput.files&&scanFormPhotoInput.files[0];
+     if(f)scanPaperFormFromImageFile(f);
+   });
+ }
+
 
 
 
@@ -5852,6 +6191,15 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
    }
  }catch(e){}
 
+ const saveLwHistoryOnlyBtn=document.getElementById('saveLwHistoryOnlyBtn');
+ if(saveLwHistoryOnlyBtn){
+   saveLwHistoryOnlyBtn.addEventListener('click',async()=>{
+     await recordPdfInHistory(null,null,1);
+     const histDet=document.getElementById('historyDetails');
+     if(histDet)histDet.open=true;
+     showToast('💾 Lohnwoche in der Historie gespeichert.');
+   });
+ }
  loadUserSettings();
  loadDraft();
  applyDefaultTechnicianIfEmpty();
