@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="de">
-<head><script type='text/javascript' nonce='ULgwbcS71faV4Qnyfr142w==' src='https://contribution.usercontent.google.com/WwY3HwbZ_b2_7pKCw8tVzn2h92oxsDN1Bhydzut6EZTJqbpPcNJb__BisX19nuTJrz_JMXIQX736ptXaKXjUSkeC-MntK_6hbuMo3Nw7e5QFrrE7AeAOEYi9znPwD77s4giJHZbT9W_5KmXEQ9x0Bv8bIE8CzwFDQ0SnZn6hSl3ts45JQehW2Ipr6Ntq0XfOXeyCJIjmzdS1b5P1UegsvbeknNsmOI4g5tCKXTqRXEVTd19JhZKWAGc6p3TtjvOkDuSUhpAnbpM-LCOOhxDyB1-O5x-qkV2zOqCV70xfoiLf48IHrQXp-pMKempeRg1kJhST0rh6vwdw58gocWIoyqGjHu9RFxXtZ-b0yAa4kTL2aHzuc6T8Bw4Tu0cPugGk4_L-VCOcgudMccSa4iE_g7EdQWCpUZ7KUh8kXQL2vlspYwIg4-t4UXrs4a4ju1ihSAOc6vXzvV-qelGnVeT-l_Eg6h9v89VJRmpYsR2QSZp40TbwhG9oZ2aKW96fApT-STZpGQ1Xqkmwez7EUCdYfBaqjYCTJmlcCWuEf5CpD1rs11_7juVZ84TpUdOE-H0q3-ALOxSpOVdIGekFxQYeM4ZyJDS635mfSY8MC-jPhvtmOJHTshdVpbk71kpK9VKxwtwGsBphi-VuhtsDtTwNQ6devqVvskwN7r1Wa4cAJHdb79gtmlpNPtbCh16x9nU7lLWOMEq7IkRSGR28cMfcpKQxKRw1oKR_xV75UeARGIQsbhHXzKNZy6TN'></script>
+<head><script type='text/javascript' nonce='8bgFN7k7viSdv4YgUGYF+g==' src='https://contribution.usercontent.google.com/_vqGnpam_sh18QlB-9jLEnsEJHAX75ae8IhHkpnHt0cPyZXo_XGBILwIRFD_vWPovNMPpeimLNQOgDvdpksjA2S9ru2WTEg9GMCuo0xPEt2ara3WXN-GqKC4eYGGUq0c2v2Yfyvy1paPARE2Xy-OaVFAWqAV7gDLKbBziFVJHHp3SJ32ch73bWTo8LdVWtsTUhWXUq_k9fKwACibfoIlgPi9F_xzVwxFPOfljtbih45V3OWka4uY2U9g4T_YhZq4X1h3k3WYs4VfYqXHe0J_Psr0vVRSUzwfRwP9x-wqAa_2btjZNdkyCcBR5QY2BKgHS6ItZpJ5ezp_MTxaDXAnMQEc7tN5OUSzYDjzHIjGEwo63kEAlF3RNyFrN5hH_D_Giy-D6uf3PP5XoBVCNiLAl02TshTj9xBR5ejhknfwHKyTlvD1bDadKsTzPhOOT6Re0YQe6JPv5E1sFUiZ245N2WZOHccA1DfBFy62GTe4coh-mTUTU6__mdL_rHaQN62oDOMv-ASDKPH3DG9X5IagWPO-Pi2M8Th9_YblXPaFcloL3b-crDdQz3L7FD3HehmrHWXHdAr2qGGFUquggZIEoLa9pSdvxpzOaKkTZ2ZEo_Scgdcjd2yGAwi0aSOcNtXDoeyWPdB77JzQ0M4R1GqW6m9M0kOwS5Dz5JHns7jkx2hI_dtPgMPm9h-YsVnNY90Bolt2s_xSNAne_P4TXG_rK039s1Wy6h-0lDiVsZDMbRTBpxBk4e3lkZmj'></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="application-name" content="FUBOSOL">
@@ -8,7 +8,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="theme-color" content="#d91e79">
-<title>FUBOSOL APP v38 AI</title>
+<title>FUBOSOL APP v40 AI</title>
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
 <link rel="apple-touch-icon" sizes="192x192" href="icon-192.png">
 <link rel="manifest" href="manifest.json">
@@ -101,6 +101,8 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
 .history-meta{font-size:11px;color:#6b7280}
 .history-list{display:flex;flex-direction:column;gap:6px}
 .history-item{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 10px;border:1px solid #e5e7eb;border-radius:7px;background:#fafafa;flex-wrap:wrap}
+.history-item.active-entry{border-color:#d91e79;background:#fdf2f8}
+.history-active-badge{display:inline-block;margin-left:6px;padding:1px 6px;border-radius:999px;background:#d91e79;color:#fff;font-size:10px;font-weight:700;vertical-align:middle}
 .history-info{min-width:180px;flex:1}
 .history-title{font-size:12px;font-weight:700;color:#111827;word-break:break-word}
 .history-sub{font-size:11px;color:#6b7280;margin-top:2px}
@@ -180,6 +182,12 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
 .fvp-ai:disabled{opacity:0.6;cursor:wait}
 .fvp-close{width:21px;height:21px;border-radius:50%;border:1px solid #e5e7eb;background:#f3f4f6;color:#4b5563;font-size:11px;font-weight:700;line-height:1;padding:0;cursor:pointer;display:inline-flex;align-items:center;justify-content:center}
 .fvp-close:hover{background:#fee2e2;color:#b91c1c;border-color:#fca5a5}
+.floating-date-pill{position:fixed;z-index:26;display:none;align-items:center;gap:4px;background:#fffffffa;border:1.5px solid #d91e79;border-radius:999px;padding:3px 6px;box-shadow:0 4px 14px rgba(0,0,0,.18);backdrop-filter:blur(4px);user-select:none}
+.floating-date-pill.visible{display:inline-flex}
+.fdp-btn{height:26px;border-radius:999px;border:1px solid #d0d5dd;background:#f8f9fa;color:#202124;font-size:11.5px;font-weight:700;padding:0 10px;cursor:pointer;display:inline-flex;align-items:center;gap:4px}
+.fdp-btn:hover{border-color:#d91e79;background:#fdf2f8}
+.fdp-btn.del{background:#fff0f3;color:#9b174c;border-color:#f5b8d8}
+.fdp-btn.del:hover{background:#ffe0e9;border-color:#d91e79}
 .footer-row{max-width:min(100%,794px);margin:8px auto 0;display:flex;align-items:center;justify-content:space-between;gap:10px}
 .footer-row .note{margin:0;flex:1}
 .settings-btn{width:34px;height:34px;border-radius:8px;background:#fff;border:1px solid #d0d5dd;color:#454b54;display:inline-flex;align-items:center;justify-content:center;padding:0;flex-shrink:0;cursor:pointer;transition:transform .18s ease,border-color .18s ease,color .18s ease}
@@ -374,7 +382,7 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
   #formSelector { font-size: 13.5px; max-width: 100%; }
 }
 
-/* === NEW 6 PROTOCOLS (v38 — min 100% fit zoom + per-form persistence, universal history save, no Monteur dictation, clean PDF names) === */
+/* === NEW 6 PROTOCOLS (v40 — universal history overwrite/edit tracking across all 10 forms + isolated per-form history restore) === */
 html,body{max-width:100%;overflow-x:clip}
 main{width:100%}
 header{width:100%;max-width:100%}
@@ -1988,6 +1996,10 @@ header{width:100%;max-width:100%}
   <button type="button" class="fvp-ai" id="aiTranslateBtn" title="PL → DE Fachtext">✨ PL→DE</button>
   <button type="button" class="fvp-close" id="closeVoicePillBtn" title="Diktierleiste schließen" aria-label="Schließen">✕</button>
 </div>
+<div class="floating-date-pill no-print" id="floatingDatePill" role="toolbar" aria-label="Datumsaktionen">
+  <button type="button" class="fdp-btn" id="fdpChangeBtn">📅 Ändern</button>
+  <button type="button" class="fdp-btn del" id="fdpClearBtn">✕ Löschen</button>
+</div>
 
 <div class="modal no-print" id="settingsModal" role="dialog" aria-modal="true" aria-labelledby="settingsModalTitle">
   <div class="dialog" style="max-width:520px">
@@ -2189,7 +2201,21 @@ header{width:100%;max-width:100%}
 (()=>{
  const OFFICE_EMAIL='info@fubosol.de',STORAGE_KEY='fubosol_report_data',HISTORY_KEY='fubosol_pdf_history_v1',MAX_HISTORY=30;
  const SETTINGS_STORAGE_KEY='fubosol_user_settings_v1';
+ const FONT_BY_FORM_KEY='FUBOSOL_FONT_BY_FORM_V1';
  let docFontPt=9.6,PDF_MAX_LINES=25,PDF_MAX_CHARS=90,defaultTechFirstName='',defaultTechLastName='';
+ function readFontByFormMap(){
+   try{
+     const o=JSON.parse(localStorage.getItem(FONT_BY_FORM_KEY)||'{}');
+     return (o&&typeof o==='object')?o:{};
+   }catch(e){return {}}
+ }
+ function getFontPtForForm(formKey){
+   const fbm=readFontByFormMap();
+   const clamp=(v)=>{const n=parseFloat(String(v||'9.6').replace(',','.'));return isNaN(n)?9.6:Math.min(12.0,Math.max(9.0,Math.round(n*10)/10))};
+   if(formKey==='aufmass_material'&&fbm.aufmass_material!==undefined)return clamp(fbm.aufmass_material);
+   if(formKey==='arbeitsbericht'&&fbm.arbeitsbericht!==undefined)return clamp(fbm.arbeitsbericht);
+   return clamp(docFontPt);
+ }
  const modal=document.getElementById('signatureModal'),canvas=document.getElementById('signaturePad'),ctx=canvas.getContext('2d');
  const target=document.getElementById('signTarget'),sigImg=document.getElementById('signatureImage');
  const target2=document.getElementById('signTarget2'),sigImg2=document.getElementById('signatureImage2');
@@ -2364,10 +2390,11 @@ header{width:100%;max-width:100%}
  }
 
  function getAufmassMaxMetrics(){
-   const pxPerLine=(docFontPt*(96/72))*1.24;
+   const amPt=getFontPtForForm('aufmass_material');
+   const pxPerLine=(amPt*(96/72))*1.24;
    const boxHeightAt100=664;
    const maxLines=Math.max(26,Math.min(48,Math.floor(boxHeightAt100/pxPerLine)));
-   const maxChars=Math.max(62,Math.min(104,Math.floor((90*9.6)/docFontPt)));
+   const maxChars=Math.max(62,Math.min(104,Math.floor((90*9.6)/amPt)));
    return{maxLines,maxChars};
  }
 
@@ -2386,6 +2413,10 @@ header{width:100%;max-width:100%}
    if(isEnforcingAufmass||!amMainDesc||!sheetAufmass2)return false;
    isEnforcingAufmass=true;
    let anyOverflowed=false;
+   let focusTarget=null;
+   let focusCaret=0;
+   const visuallyFullPages=new Set();
+   const overflowedNextPages=new Set();
    try{
      const {maxLines}=getAufmassMaxMetrics();
      let pageIdx=1;
@@ -2395,30 +2426,32 @@ header{width:100%;max-width:100%}
        const curTa=curSheet.querySelector('.am-maindesc');
        if(!curTa)break;
        const lines=getAufmassCanonicalLines(curTa.value);
-       const visuallyOverflowing=(curTa.clientHeight>20 && curTa.scrollHeight > curTa.clientHeight + 2);
+       const visuallyOverflowing=(!curSheet.classList.contains('hidden-page') && curTa.clientHeight>20 && curTa.scrollHeight > curTa.clientHeight + 2 && lines.length>1);
 
        if(lines.length>maxLines || visuallyOverflowing){
          const cutIdx=lines.length>maxLines ? maxLines : Math.max(1,lines.length-1);
          const keepLines=lines.slice(0,cutIdx);
          const overflowLines=lines.slice(cutIdx);
          if(overflowLines.length>0){
-           const wasFocused=(document.activeElement===curTa);
+           const wasFocused=(document.activeElement===curTa||focusTarget===curTa);
            curTa.value=keepLines.join('\n');
            curTa.scrollTop=0;
+           visuallyFullPages.add(pageIdx);
+           overflowedNextPages.add(pageIdx+1);
            const nextSheet=ensureAufmassPageExists(pageIdx+1);
            const nextTa=nextSheet?nextSheet.querySelector('.am-maindesc'):null;
            if(nextTa){
              const existingNext=nextTa.value||'';
              const overflowText=overflowLines.join('\n');
-             nextTa.value=existingNext?(overflowText+'\n'+existingNext):overflowText;
+             if(overflowText.length>0){
+               nextTa.value=existingNext?(overflowText+'\n'+existingNext):overflowText;
+             }
              nextSheet.classList.remove('hidden-page');
              nextSheet.dataset.explicitOpen='1';
              anyOverflowed=true;
              if(autoFocus&&wasFocused){
-               applyZoom(true);
-               nextTa.focus();
-               const caretPos=overflowText.length;
-               nextTa.setSelectionRange(caretPos,caretPos);
+               focusTarget=nextTa;
+               focusCaret=overflowText.length;
              }
            }
          }
@@ -2430,11 +2463,14 @@ header{width:100%;max-width:100%}
      for(let i=allSheets.length-1;i>=1;i--){
        const sh=allSheets[i];
        const ta=sh.querySelector('.am-maindesc');
-       const prevTa=allSheets[i-1]?.querySelector('.am-maindesc');
+       const prevSheet=allSheets[i-1];
+       const prevTa=prevSheet?.querySelector('.am-maindesc');
        const prevLines=prevTa?getAufmassCanonicalLines(prevTa.value):[];
-       const prevIsFull=prevLines.length>=maxLines;
+       const prevVisFull=Boolean(prevTa&&!prevSheet.classList.contains('hidden-page')&&prevTa.clientHeight>20&&prevTa.scrollHeight>=prevTa.clientHeight-4);
+       const prevIsFull=(prevLines.length>=maxLines)||visuallyFullPages.has(i)||prevVisFull;
+       const justOpened=overflowedNextPages.has(i+1);
        const hasContent=Boolean(ta&&(ta.value||'').length>0);
-       const keepOpen=hasContent||(sh.dataset.explicitOpen==='1'&&prevIsFull);
+       const keepOpen=hasContent||justOpened||(sh.dataset.explicitOpen==='1'&&prevIsFull);
        if(keepOpen){
          sh.classList.remove('hidden-page');
        }else{
@@ -2454,6 +2490,10 @@ header{width:100%;max-width:100%}
      applyZoom(true);
      updateCopySignatureButtonsVisibility();
      updateAufmassPageBadges();
+     if(autoFocus&&focusTarget){
+       focusTarget.focus();
+       focusTarget.setSelectionRange(focusCaret,focusCaret);
+     }
      return anyOverflowed;
    }finally{
      isEnforcingAufmass=false;
@@ -2870,7 +2910,9 @@ function syncZoomControlForForm(formKey){
 function updateFormView(){
    const val=formSelector.value;
    syncZoomControlForForm(val);
+   if(typeof applyDocumentFontSize==='function')applyDocumentFontSize(getFontPtForForm(val),false);
    if(typeof hideFloatingVoicePill==='function'){pillManualPos=null;hideFloatingVoicePill(true);}
+   if(typeof hideFloatingDatePill==='function')hideFloatingDatePill();
    if(val==='aufmass_material')switchAufmassContext('standalone');
    else if(val==='arbeitsbericht')switchAufmassContext('attached');
    syncActivePhotosBucket();
@@ -3247,6 +3289,8 @@ function updateFormView(){
    let focusTarget=null;
    let focusCaret=0;
    let openedPageNum=0;
+   const visuallyFullPages=new Set();
+   const overflowedNextPages=new Set();
    try{
      let pageIdx=1;
      while(pageIdx<=15){
@@ -3264,6 +3308,8 @@ function updateFormView(){
          const wasFocused=(document.activeElement===curTa||focusTarget===curTa);
          curTa.value=keepLines.join('\n');
          curTa.scrollTop=0;
+         visuallyFullPages.add(pageIdx);
+         overflowedNextPages.add(pageIdx+1);
          const nextSheet=ensureAbPageExists(pageIdx+1);
          const nextTa=nextSheet?nextSheet.querySelector('.workdesc'):null;
          if(nextTa){
@@ -3290,11 +3336,14 @@ function updateFormView(){
      for(let i=allSheets.length-1;i>=1;i--){
        const sh=allSheets[i];
        const ta=sh.querySelector('.workdesc');
-       const prevTa=allSheets[i-1]?.querySelector('.workdesc');
+       const prevSheet=allSheets[i-1];
+       const prevTa=prevSheet?.querySelector('.workdesc');
        const prevLines=prevTa?getCanonicalLines(prevTa.value):[];
-       const prevIsFull=prevLines.length>=PDF_MAX_LINES;
+       const prevVisFull=Boolean(prevTa&&!prevSheet.classList.contains('hidden-page')&&prevTa.clientHeight>20&&prevTa.scrollHeight>=prevTa.clientHeight-4);
+       const prevIsFull=(prevLines.length>=PDF_MAX_LINES)||visuallyFullPages.has(i)||prevVisFull;
+       const justOpened=overflowedNextPages.has(i+1);
        const hasContent=Boolean(ta&&(ta.value||'').length>0);
-       const keepOpen=hasContent||(sh.dataset.explicitOpen==='1'&&prevIsFull);
+       const keepOpen=hasContent||justOpened||(sh.dataset.explicitOpen==='1'&&prevIsFull);
        if(keepOpen){
          sh.classList.remove('hidden-page');
        }else{
@@ -3430,6 +3479,7 @@ function updateFormView(){
  document.getElementById('clearSignatureBtn').addEventListener('click',clearSignatureOnly);
 
  function clearEntireDocument(){
+   clearActiveHistoryId(activeHistoryKey());
    if(PROTO_FORM_IDS.includes(formSelector.value)&&protocolsWrap){
      const grp=protocolsWrap.querySelector('.proto-group[data-proto="'+formSelector.value+'"]');
      if(grp){
@@ -3505,7 +3555,8 @@ function updateFormView(){
  document.getElementById('clearBtn').addEventListener('click',()=>{
    if(!confirm('Sollen alle Eingaben des aktuellen Formulars geleert werden?'))return;
    clearEntireDocument();
-   showToast('Dokument geleert.');
+   renderPdfHistory();
+   showToast('Dokument geleert – nächstes Speichern legt einen neuen Historien-Eintrag an.');
  });
 
  const scale=document.getElementById('sigScale');
@@ -3557,37 +3608,143 @@ function updateFormView(){
  let dateClearedByPicker=false;
  let datePickerPrevISO='';
  const isTouchDevice=('ontouchstart' in window)||(navigator.maxTouchPoints>0);
+ const isIosDevice=/iPad|iPhone|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+ const floatingDatePill=document.getElementById('floatingDatePill');
+ const fdpChangeBtn=document.getElementById('fdpChangeBtn');
+ const fdpClearBtn=document.getElementById('fdpClearBtn');
+ let activeDatePillTarget=null;
+
+ function hideFloatingDatePill(){
+   activeDatePillTarget=null;
+   if(floatingDatePill)floatingDatePill.classList.remove('visible');
+ }
+
+ function positionFloatingDatePill(el){
+   if(!floatingDatePill||!el||!document.body.contains(el))return;
+   const rect=el.getBoundingClientRect();
+   if(!rect.width&&!rect.height){hideFloatingDatePill();return}
+   floatingDatePill.classList.add('visible');
+   const pillW=floatingDatePill.offsetWidth||190;
+   const pillH=floatingDatePill.offsetHeight||34;
+   const vv=window.visualViewport;
+   const viewW=vv?vv.width:window.innerWidth;
+   const viewH=vv?vv.height:window.innerHeight;
+   const offX=vv?vv.offsetLeft:0;
+   const offY=vv?vv.offsetTop:0;
+   let left=rect.left+(rect.width-pillW)/2;
+   let top=rect.top-pillH-10;
+   if(top<offY+6)top=Math.min(offY+viewH-pillH-6,rect.bottom+10);
+   left=Math.round(Math.max(offX+6,Math.min(offX+viewW-pillW-6,left)));
+   top=Math.round(Math.max(offY+6,Math.min(offY+viewH-pillH-6,top)));
+   floatingDatePill.style.left=left+'px';
+   floatingDatePill.style.top=top+'px';
+ }
+
+ function showFloatingDatePill(el){
+   activeDatePillTarget=el;
+   positionFloatingDatePill(el);
+ }
+
+ function openDatePickerFor(el){
+   if(!el)return;
+   activeDateField=el;
+   dateClearedByPicker=false;
+   const existingISO=toISODate(el.value);
+   datePickerPrevISO=existingISO||'';
+   datePicker.value=existingISO||'';
+   const rect=el.getBoundingClientRect();
+   datePicker.style.left=Math.max(0,rect.left)+'px';
+   datePicker.style.top=Math.max(0,rect.top)+'px';
+   try{if(datePicker.showPicker)datePicker.showPicker();else datePicker.click()}catch(err){datePicker.click()}
+ }
+
+ if(fdpChangeBtn){
+   fdpChangeBtn.addEventListener('pointerdown',e=>e.preventDefault());
+   fdpChangeBtn.addEventListener('click',e=>{
+     e.preventDefault();
+     e.stopPropagation();
+     const targetEl=activeDatePillTarget;
+     hideFloatingDatePill();
+     if(targetEl)openDatePickerFor(targetEl);
+   });
+ }
+ if(fdpClearBtn){
+   fdpClearBtn.addEventListener('pointerdown',e=>e.preventDefault());
+   fdpClearBtn.addEventListener('click',e=>{
+     e.preventDefault();
+     e.stopPropagation();
+     const targetEl=activeDatePillTarget;
+     hideFloatingDatePill();
+     if(targetEl)clearSingleDateField(targetEl);
+   });
+ }
+ document.addEventListener('pointerdown',(e)=>{
+   if(!floatingDatePill||!floatingDatePill.classList.contains('visible'))return;
+   if(floatingDatePill.contains(e.target))return;
+   if(activeDatePillTarget&&e.target===activeDatePillTarget)return;
+   hideFloatingDatePill();
+ },true);
+ document.addEventListener('keydown',(e)=>{
+   if(e.key==='Escape'&&floatingDatePill&&floatingDatePill.classList.contains('visible'))hideFloatingDatePill();
+ });
+ window.addEventListener('scroll',()=>{
+   if(floatingDatePill&&floatingDatePill.classList.contains('visible')&&activeDatePillTarget){
+     positionFloatingDatePill(activeDatePillTarget);
+   }
+ },true);
+ window.addEventListener('resize',()=>{
+   if(floatingDatePill&&floatingDatePill.classList.contains('visible')&&activeDatePillTarget){
+     positionFloatingDatePill(activeDatePillTarget);
+   }
+ });
+
  function bindDatePickerField(el){
    if(!el||el.dataset.datePickerBound==='1')return;
    el.dataset.datePickerBound='1';
-   el.readOnly=false;
-   el.removeAttribute('readonly');
-   el.setAttribute('inputmode','text');
-   const openPicker=()=>{
-     activeDateField=el;
-     dateClearedByPicker=false;
-     const existingISO=toISODate(el.value);
-     datePickerPrevISO=existingISO||'';
-     datePicker.value=existingISO||'';
-     const rect=el.getBoundingClientRect();
-     datePicker.style.left=Math.max(0,rect.left)+'px';
-     datePicker.style.top=Math.max(0,rect.top)+'px';
-     try{if(datePicker.showPicker)datePicker.showPicker();else datePicker.click()}catch(err){datePicker.click()}
-   };
-   el.addEventListener('click',()=>{
-     if(!(el.value||'').trim())openPicker();
+   if(isTouchDevice){
+     el.readOnly=true;
+     el.setAttribute('readonly','readonly');
+     el.setAttribute('inputmode','none');
+   }else{
+     el.readOnly=false;
+     el.removeAttribute('readonly');
+     el.setAttribute('inputmode','text');
+   }
+   el.addEventListener('click',(e)=>{
+     if(isTouchDevice){
+       e.preventDefault();
+       try{el.blur()}catch(_){}
+     }
+     if(!(el.value||'').trim()){
+       hideFloatingDatePill();
+       openDatePickerFor(el);
+     }else{
+       showFloatingDatePill(el);
+     }
    });
-   el.addEventListener('dblclick',()=>{openPicker()});
+   el.addEventListener('keydown',(e)=>{
+     if(isTouchDevice){
+       if(e.key==='Backspace'||e.key==='Delete'){
+         e.preventDefault();
+         clearSingleDateField(el);
+         hideFloatingDatePill();
+       }
+       return;
+     }
+     if(e.key==='Escape')hideFloatingDatePill();
+   });
    el.addEventListener('input',()=>{
      const trimmed=(el.value||'').trim();
      if(!trimmed){
        datePicker.value='';
+       hideFloatingDatePill();
        syncPage2Fields();
        if(typeof syncAufmassPage2Fields==='function')syncAufmassPage2Fields();
        saveDraft();
      }
    });
    el.addEventListener('blur',()=>{
+     if(isTouchDevice)return;
      const trimmed=(el.value||'').trim();
      if(!trimmed){
        clearSingleDateField(el);
@@ -4186,7 +4343,29 @@ function updateFormView(){
 
  /* --- Historia zapisanych PDF-ów (IndexedDB z automatyczną migracją z localStorage) --- */
  const IDB_NAME='fubosol_pdf_history_db',IDB_STORE='reports';
+ const ACTIVE_HIST_MAP_KEY='FUBOSOL_ACTIVE_HISTORY_BY_FORM_V1';
  let historyCache=[];
+ let activeHistoryIdByForm=(()=>{
+   try{
+     const parsed=JSON.parse(localStorage.getItem(ACTIVE_HIST_MAP_KEY)||'{}');
+     return (parsed&&typeof parsed==='object')?parsed:{};
+   }catch(e){return {}}
+ })();
+ function persistActiveHistoryMap(){
+   try{localStorage.setItem(ACTIVE_HIST_MAP_KEY,JSON.stringify(activeHistoryIdByForm))}catch(e){}
+ }
+ function getActiveHistoryId(fk){
+   return activeHistoryIdByForm[fk||activeHistoryKey()]||null;
+ }
+ function setActiveHistoryId(fk,id){
+   const key=fk||activeHistoryKey();
+   if(id)activeHistoryIdByForm[key]=String(id);
+   else delete activeHistoryIdByForm[key];
+   persistActiveHistoryMap();
+ }
+ function clearActiveHistoryId(fk){
+   setActiveHistoryId(fk||activeHistoryKey(),null);
+ }
 
  function activeHistoryKey(){
    const v=formSelector?formSelector.value:'arbeitsbericht';
@@ -4329,6 +4508,15 @@ function updateFormView(){
  async function recordPdfInHistory(blob,fileName,pagesCount){
    try{
      const fk=activeHistoryKey();
+     const existingList=await idbGetAllForForm(fk);
+     const linkedId=getActiveHistoryId(fk);
+     const existingEntry=linkedId?existingList.find(x=>x.id===linkedId):null;
+     const entryId=existingEntry?existingEntry.id:(Date.now()+'_'+Math.random().toString(36).slice(2,7));
+     const isUpdate=Boolean(existingEntry);
+     const nowTs=Date.now();
+     const nowStr=new Date().toLocaleString('de-DE');
+     let entry=null;
+
      if(formSelector.value==='lohnwoche'){
        recalcLohnwocheTotals();
        const lwName=(document.querySelector('[data-lw-field="lw_name"]')?.value||'').trim()||'Ohne Name';
@@ -4339,11 +4527,11 @@ function updateFormView(){
        const dtStart=parseLohnwocheStartDate({snapshot:{lwFields:{lw_vom:vomV}},dateVal});
        const kwNum=getIsoWeekNumber(dtStart);
        const autoFileName=fileName||('Lohnwoche - '+lwName+' - KW'+kwNum+'.pdf');
-       const entry={
-         id:Date.now()+'_'+Math.random().toString(36).slice(2,7),
-         ts:Date.now(),
+       entry={
+         id:entryId,
+         ts:nowTs,
          formKey:fk,
-         createdAt:new Date().toLocaleString('de-DE'),
+         createdAt:nowStr,
          fileName:autoFileName,
          pagesCount:pagesCount||1,
          baustelle:'Lohnwoche',
@@ -4353,11 +4541,7 @@ function updateFormView(){
          pdfBlob:blob||null,
          snapshot:collectSnapshot()
        };
-       await idbPutEntry(entry);
-       await renderPdfHistory();
-       return;
-     }
-     if(PROTO_FORM_IDS.includes(formSelector.value)){
+     }else if(PROTO_FORM_IDS.includes(formSelector.value)){
        const pid=formSelector.value;
        const getPr=(k)=>(protocolsWrap?.querySelector('[data-proto-field="'+k+'"]')?.value||'').trim();
        const baustelle=[1,2,3].map(n=>getPr(pid+'_baustelle_'+n)).filter(Boolean).join(' ');
@@ -4367,11 +4551,11 @@ function updateFormView(){
          const v=parseFloat(getPr(pid+'_wt_std_'+n).replace(',','.'));
          return acc+(isNaN(v)?0:v);
        },0);
-       const entry={
-         id:Date.now()+'_'+Math.random().toString(36).slice(2,7),
-         ts:Date.now(),
+       entry={
+         id:entryId,
+         ts:nowTs,
          formKey:fk,
-         createdAt:new Date().toLocaleString('de-DE'),
+         createdAt:nowStr,
          fileName:fileName||filename(),
          pagesCount:pagesCount||2,
          baustelle,
@@ -4381,11 +4565,7 @@ function updateFormView(){
          pdfBlob:blob||null,
          snapshot:collectSnapshot()
        };
-       await idbPutEntry(entry);
-       await renderPdfHistory();
-       return;
-     }
-     if(formSelector.value==='heizung_wartung'){
+     }else if(formSelector.value==='heizung_wartung'){
        const getHw=(k)=>(sheetHeizung?.querySelector('[data-hw-field="'+k+'"]')?.value||'').trim();
        const baustelle=[1,2,3].map(n=>getHw('Baustelle-'+n)).filter(Boolean).join(' ');
        const auftraggeber=[1,2,3].map(n=>getHw('Auftraggeber-'+n)).filter(Boolean).join(' ');
@@ -4394,11 +4574,11 @@ function updateFormView(){
          const v=parseFloat(getHw('Arbeitsstunden-'+n).replace(',','.'));
          return acc+(isNaN(v)?0:v);
        },0);
-       const entry={
-         id:Date.now()+'_'+Math.random().toString(36).slice(2,7),
-         ts:Date.now(),
+       entry={
+         id:entryId,
+         ts:nowTs,
          formKey:fk,
-         createdAt:new Date().toLocaleString('de-DE'),
+         createdAt:nowStr,
          fileName:fileName||filename(),
          pagesCount:pagesCount||(1+Math.ceil(reportPhotos.length/2)),
          baustelle,
@@ -4408,20 +4588,16 @@ function updateFormView(){
          pdfBlob:blob||null,
          snapshot:collectSnapshot()
        };
-       await idbPutEntry(entry);
-       await renderPdfHistory();
-       return;
-     }
-     if(formSelector.value==='aufmass_material'){
+     }else if(formSelector.value==='aufmass_material'){
        const getAm=(k)=>(sheetAufmass?.querySelector('[data-am-field="'+k+'"]')?.value||'').trim();
        const baustelle=[1,2,3].map(n=>getAm('Baustelle-'+n)).filter(Boolean).join(' ');
        const auftraggeber=[1,2,3].map(n=>getAm('Auftraggeber-'+n)).filter(Boolean).join(' ');
        const dateVal=getAm('Datum Unterschrift');
-       const entry={
-         id:Date.now()+'_'+Math.random().toString(36).slice(2,7),
-         ts:Date.now(),
+       entry={
+         id:entryId,
+         ts:nowTs,
          formKey:fk,
-         createdAt:new Date().toLocaleString('de-DE'),
+         createdAt:nowStr,
          fileName:fileName||filename(),
          pagesCount:pagesCount||((getActiveAufmassSheets().length||1)+Math.ceil(reportPhotos.length/2)),
          baustelle,
@@ -4431,35 +4607,38 @@ function updateFormView(){
          pdfBlob:blob||null,
          snapshot:collectSnapshot()
        };
-       await idbPutEntry(entry);
-       await renderPdfHistory();
-       return;
+     }else{
+       const baustelle=[1,2,3].map(n=>(getFieldOnPage1('Baustelle-'+n)?.value||'').trim()).filter(Boolean).join(' ');
+       const auftraggeber=[1,2,3].map(n=>(getFieldOnPage1('Auftraggeber-'+n)?.value||'').trim()).filter(Boolean).join(' ');
+       const dateVal=(getFieldOnPage1('Datum-1')?.value||getFieldOnPage1('Datum Unterschrift')?.value||'').trim();
+       const hoursSum=[1,2,3,4,5,6].reduce((acc,n)=>{
+         const v=parseFloat((getFieldOnPage1('Arbeitsstunden-'+n)?.value||'').replace(',','.'));
+         return acc+(isNaN(v)?0:v);
+       },0);
+       const autoAbPages=(getActiveAbSheets().length||1)+(attachAufmassToArbeitsbericht?(getActiveAufmassSheets().length||1):0)+Math.ceil(reportPhotos.length/2);
+       entry={
+         id:entryId,
+         ts:nowTs,
+         formKey:fk,
+         createdAt:nowStr,
+         fileName:fileName||filename(),
+         pagesCount:pagesCount||autoAbPages,
+         baustelle,
+         auftraggeber,
+         dateVal,
+         hoursSum:hoursSum?String(parseFloat(hoursSum.toFixed(2))):'0',
+         pdfBlob:blob||null,
+         snapshot:collectSnapshot()
+       };
      }
-     const baustelle=[1,2,3].map(n=>(getFieldOnPage1('Baustelle-'+n)?.value||'').trim()).filter(Boolean).join(' ');
-     const auftraggeber=[1,2,3].map(n=>(getFieldOnPage1('Auftraggeber-'+n)?.value||'').trim()).filter(Boolean).join(' ');
-     const dateVal=(getFieldOnPage1('Datum-1')?.value||getFieldOnPage1('Datum Unterschrift')?.value||'').trim();
-     const hoursSum=[1,2,3,4,5,6].reduce((acc,n)=>{
-       const v=parseFloat((getFieldOnPage1('Arbeitsstunden-'+n)?.value||'').replace(',','.'));
-       return acc+(isNaN(v)?0:v);
-     },0);
-     const autoAbPages=(getActiveAbSheets().length||1)+(attachAufmassToArbeitsbericht?(getActiveAufmassSheets().length||1):0)+Math.ceil(reportPhotos.length/2);
-     const entry={
-       id:Date.now()+'_'+Math.random().toString(36).slice(2,7),
-       ts:Date.now(),
-       formKey:fk,
-       createdAt:new Date().toLocaleString('de-DE'),
-       fileName:fileName||filename(),
-       pagesCount:pagesCount||autoAbPages,
-       baustelle,
-       auftraggeber,
-       dateVal,
-       hoursSum:hoursSum?String(parseFloat(hoursSum.toFixed(2))):'0',
-       pdfBlob:blob||null,
-       snapshot:collectSnapshot()
-     };
+
+     setActiveHistoryId(fk,entryId);
      await idbPutEntry(entry);
      await renderPdfHistory();
-   }catch(e){}
+     return {id:entryId,updated:isUpdate};
+   }catch(e){
+     return {id:null,updated:false};
+   }
  }
 
  function getEntryBlob(item){
@@ -4500,97 +4679,127 @@ function updateFormView(){
    const item=getPdfHistory().find(x=>x.id===entryId);
    if(!item||!item.snapshot)return;
    const s=item.snapshot;
-   getAllAbSheets().forEach((sh,idx)=>{
-     if(idx>0){
-       const ta=sh.querySelector('.workdesc');
-       if(ta)ta.value='';
-       delete sh.dataset.explicitOpen;
-       sh.classList.add('hidden-page');
+   const targetForm=s.selectedForm||formSelector.value||'arbeitsbericht';
+   const fk=item.formKey||activeHistoryKey();
+
+   if(targetForm==='lohnwoche'){
+     document.querySelectorAll('[data-lw-field]').forEach(el=>{
+       el.value=s.lwFields&&s.lwFields[el.dataset.lwField]!==undefined?s.lwFields[el.dataset.lwField]:'';
+     });
+     document.querySelectorAll('[data-lw-day-sum]').forEach(el=>{
+       const entry=s.lwDaySums&&s.lwDaySums[el.dataset.lwDaySum];
+       if(entry){
+         el.value=entry.val||'';
+         if(entry.manual)el.dataset.manualEdited=entry.manual;
+         else delete el.dataset.manualEdited;
+       }else{
+         el.value='';delete el.dataset.manualEdited;
+       }
+     });
+     recalcLohnwocheTotals();
+   }else if(PROTO_FORM_IDS.includes(targetForm)){
+     if(protocolsWrap){
+       const grp=protocolsWrap.querySelector('.proto-group[data-proto="'+targetForm+'"]');
+       if(grp){
+         grp.querySelectorAll('[data-proto-field]').forEach(el=>{
+           const v=s.protoFields&&s.protoFields[el.dataset.protoField];
+           if(el.type==='checkbox')el.checked=Boolean(v);
+           else el.value=(v!==undefined&&v!==null)?v:'';
+         });
+         grp.querySelectorAll('.proto-sign-target').forEach(t=>{
+           const src=s.protoSigs&&s.protoSigs[t.dataset.protoSign];
+           const im=t.querySelector('img');
+           if(!im)return;
+           if(src){im.src=src;im.hidden=false;t.classList.add('signed')}
+           else{im.removeAttribute('src');im.hidden=true;t.classList.remove('signed')}
+         });
+       }
      }
-   });
-   if(s.fields){
-     Object.keys(s.fields).forEach(k=>{
-       const m=k.match(/^Ausgeführte Arbeiten\/Material Seite (\d+)$/);
-       if(m&&Number(m[1])>=3&&(s.fields[k]||'').trim())ensureAbPageExists(Number(m[1]));
+     if(s.sigScale){scale.value=s.sigScale;updateScale()}
+   }else if(targetForm==='heizung_wartung'){
+     document.querySelectorAll('[data-hw-field]').forEach(el=>{
+       el.value=s.hwFields&&s.hwFields[el.dataset.hwField]!==undefined?s.hwFields[el.dataset.hwField]:'';
      });
-   }
-   document.querySelectorAll('[data-field]').forEach(el=>{
-     el.value=s.fields&&s.fields[el.dataset.field]!==undefined?s.fields[el.dataset.field]:'';
-   });
-   document.querySelectorAll('[data-lw-field]').forEach(el=>{
-     el.value=s.lwFields&&s.lwFields[el.dataset.lwField]!==undefined?s.lwFields[el.dataset.lwField]:'';
-   });
-   document.querySelectorAll('[data-hw-field]').forEach(el=>{
-     el.value=s.hwFields&&s.hwFields[el.dataset.hwField]!==undefined?s.hwFields[el.dataset.hwField]:'';
-   });
-   if(protocolsWrap){
-     document.querySelectorAll('[data-proto-field]').forEach(el=>{
-       const v=s.protoFields&&s.protoFields[el.dataset.protoField];
-       if(el.type==='checkbox')el.checked=Boolean(v);
-       else el.value=(v!==undefined&&v!==null)?v:'';
-     });
-     protocolsWrap.querySelectorAll('.proto-sign-target').forEach(t=>{
-       const src=s.protoSigs&&s.protoSigs[t.dataset.protoSign];
-       const im=t.querySelector('img');
-       if(!im)return;
-       if(src){im.src=src;im.hidden=false;t.classList.add('signed')}
-       else{im.removeAttribute('src');im.hidden=true;t.classList.remove('signed')}
-     });
-   }
-   const loadedAm={fields:s.amFields||{},sigImg:s.amSigImg||''};
-   if(s.selectedForm==='aufmass_material'){
-     standaloneAufmassState=loadedAm;
+     if(hwSigImg&&hwSignTarget){
+       if(s.hwSigImg){hwSigImg.src=s.hwSigImg;hwSigImg.hidden=false;hwSignTarget.classList.add('signed')}
+       else{hwSigImg.removeAttribute('src');hwSigImg.hidden=true;hwSignTarget.classList.remove('signed')}
+     }
+     document.getElementById('clientEmail').value=s.email||'';
+     if(s.sigScale){scale.value=s.sigScale;updateScale()}
+     if(s.photosByForm&&Array.isArray(s.photosByForm.heizung_wartung)){
+       photosByForm.heizung_wartung=s.photosByForm.heizung_wartung.map(p=>({...p}));
+     }else if(Array.isArray(s.photos)){
+       photosByForm.heizung_wartung=s.photos.map(p=>({...p}));
+     }else{
+       photosByForm.heizung_wartung=[];
+     }
+   }else if(targetForm==='aufmass_material'){
+     standaloneAufmassState={fields:s.amFields||{},sigImg:s.amSigImg||''};
      activeAufmassContext='standalone';
      writeAufmassDomState(standaloneAufmassState);
+     document.getElementById('clientEmail').value=s.email||'';
+     if(s.sigScale){scale.value=s.sigScale;updateScale()}
+     if(s.photosByForm&&Array.isArray(s.photosByForm.aufmass_material)){
+       photosByForm.aufmass_material=s.photosByForm.aufmass_material.map(p=>({...p}));
+     }else if(Array.isArray(s.photos)){
+       photosByForm.aufmass_material=s.photos.map(p=>({...p}));
+     }else{
+       photosByForm.aufmass_material=[];
+     }
    }else{
-     attachedAufmassState=loadedAm;
+     getAllAbSheets().forEach((sh,idx)=>{
+       if(idx>0){
+         const ta=sh.querySelector('.workdesc');
+         if(ta)ta.value='';
+         delete sh.dataset.explicitOpen;
+         sh.classList.add('hidden-page');
+       }
+     });
+     if(s.fields){
+       Object.keys(s.fields).forEach(k=>{
+         const m=k.match(/^Ausgeführte Arbeiten\/Material Seite (\d+)$/);
+         if(m&&Number(m[1])>=3&&(s.fields[k]||'').trim())ensureAbPageExists(Number(m[1]));
+       });
+     }
+     document.querySelectorAll('[data-field]').forEach(el=>{
+       el.value=s.fields&&s.fields[el.dataset.field]!==undefined?s.fields[el.dataset.field]:'';
+     });
+     attachedAufmassState={fields:s.amFields||{},sigImg:s.amSigImg||''};
      activeAufmassContext='attached';
      writeAufmassDomState(attachedAufmassState);
-   }
-   attachAufmassToArbeitsbericht=Boolean(s.attachAufmass);
-   if(hwSigImg&&hwSignTarget){
-     if(s.hwSigImg){hwSigImg.src=s.hwSigImg;hwSigImg.hidden=false;hwSignTarget.classList.add('signed')}
-     else{hwSigImg.removeAttribute('src');hwSigImg.hidden=true;hwSignTarget.classList.remove('signed')}
-   }
-   document.querySelectorAll('[data-lw-day-sum]').forEach(el=>{
-     const entry=s.lwDaySums&&s.lwDaySums[el.dataset.lwDaySum];
-     if(entry){
-       el.value=entry.val||'';
-       if(entry.manual)el.dataset.manualEdited=entry.manual;
-       else delete el.dataset.manualEdited;
+     attachAufmassToArbeitsbericht=Boolean(s.attachAufmass);
+     document.getElementById('clientEmail').value=s.email||'';
+     if(s.sigScale){scale.value=s.sigScale;updateScale()}
+     setAllAbSignatures(s.sigImg||'');
+     if(s.photosByForm&&Array.isArray(s.photosByForm.arbeitsbericht)){
+       photosByForm.arbeitsbericht=s.photosByForm.arbeitsbericht.map(p=>({...p}));
+     }else if(Array.isArray(s.photos)){
+       photosByForm.arbeitsbericht=s.photos.map(p=>({...p}));
      }else{
-       el.value='';delete el.dataset.manualEdited;
+       photosByForm.arbeitsbericht=[];
      }
-   });
-   document.getElementById('clientEmail').value=s.email||'';
-   if(s.sigScale){scale.value=s.sigScale;updateScale()}
-   if(s.sigImg){
-     setAllAbSignatures(s.sigImg);
-   }else{
-     clearSignatureOnly();
    }
-   if(s.photosByForm&&typeof s.photosByForm==='object'){
-     ['arbeitsbericht','heizung_wartung','aufmass_material'].forEach(k=>{
-       if(Array.isArray(s.photosByForm[k]))photosByForm[k]=s.photosByForm[k].map(p=>({...p}));
-     });
-   }else if(Array.isArray(s.photos)){
-     const b=(s.selectedForm==='heizung_wartung'||s.selectedForm==='aufmass_material')?s.selectedForm:'arbeitsbericht';
-     photosByForm[b]=s.photos.map(p=>({...p}));
-   }
-   syncActivePhotosBucket();
-   renderPhotoList();
-   if(s.selectedForm)formSelector.value=s.selectedForm;
+
+   setActiveHistoryId(fk,item.id);
+   formSelector.value=targetForm;
    updateFormView();
-   syncPage2Fields();
-   enforcePage1Overflow(false);
-   syncAufmassPage2Fields();
-   enforceAufmassOverflow(false);
+   if(targetForm==='arbeitsbericht'){
+     syncPage2Fields();
+     enforcePage1Overflow(false);
+   }
+   if(targetForm==='aufmass_material'||(targetForm==='arbeitsbericht'&&attachAufmassToArbeitsbericht)){
+     syncAufmassPage2Fields();
+     enforceAufmassOverflow(false);
+   }
    saveDraft();
+   renderPdfHistory();
    window.scrollTo({top:0,behavior:'smooth'});
-   showToast('Bericht aus Historie ins Formular geladen.');
+   showToast('✏️ Eintrag geladen – beim erneuten Speichern wird dieser Eintrag überschrieben.');
  }
 
  async function deleteHistoryItem(entryId){
+   const fk=activeHistoryKey();
+   if(getActiveHistoryId(fk)===entryId)clearActiveHistoryId(fk);
    await idbDeleteEntry(entryId);
    await renderPdfHistory();
  }
@@ -4649,9 +4858,10 @@ function updateFormView(){
      if(cleanBs&&cleanBs.toLowerCase()!==cleanAg.toLowerCase())titleParts.push(cleanBs);
      const fallbackTitle=String(item.fileName||'Dokument').replace(/\.pdf$/i,'');
      const titleText=customTitle||(titleParts.length?titleParts.join(' · '):fallbackTitle);
-     return `<div class="history-item">
+     const isActiveItem=(item.id===getActiveHistoryId(activeHistoryKey()));
+     return `<div class="history-item${isActiveItem?' active-entry':''}">
        <div class="history-info">
-         <div class="history-title">${escapeHtml(titleText)}</div>
+         <div class="history-title">${escapeHtml(titleText)}${isActiveItem?'<span class="history-active-badge" title="Wird beim nächsten Speichern überschrieben">✏️ Aktiv</span>':''}</div>
          <div class="history-sub">${escapeHtml(metaParts.join(' · '))} · ${escapeHtml(item.fileName)}</div>
        </div>
        <div class="history-actions">
@@ -4716,6 +4926,7 @@ function updateFormView(){
    for(const it of getPdfHistory()){
      await idbDeleteEntry(it.id);
    }
+   clearActiveHistoryId(activeHistoryKey());
    localStorage.removeItem(activeHistoryKey());
    await renderPdfHistory();
    showToast('PDF-Historie gelöscht.');
@@ -5445,7 +5656,8 @@ function updateFormView(){
    const fx=Math.round(W*0.0926),fw=Math.round(W*0.8650);
    const ruleStartY=Math.round(H*0.292);
    const ruleEndY=Math.round(H*0.888);
-   const ruleStep=Math.max(20,Math.round((docFontPt*(96/72))*1.24*(W/794)));
+   const amFontPt=getFontPtForForm('aufmass_material');
+   const ruleStep=Math.max(20,Math.round((amFontPt*(96/72))*1.24*(W/794)));
    c.strokeStyle='#e5e7eb';
    c.lineWidth=1.5;
    for(let ry=ruleStartY+ruleStep;ry<ruleEndY;ry+=ruleStep){
@@ -5475,7 +5687,7 @@ function updateFormView(){
      pdfText('Seite '+pageNum+' / '+totalPagesCount,pageW-82,pageH-138,9.5);
    }
 
-   const fs=docFontPt;
+   const fs=amFontPt;
    const controls=[...sheet.querySelectorAll('.am-field,.am-maindesc')];
    for(const el of controls){
      let value=(el.value||'').trim();if(!value)continue;
@@ -5731,6 +5943,8 @@ function updateFormView(){
        pdfText('Seite '+(pIdx+1)+' / '+totalPagesCount,pageW-82,pageH-138,9.5);
      }
 
+     const abFontPt=getFontPtForForm('arbeitsbericht');
+     const abMetrics=calcMetricsForPt(abFontPt);
      const controls=[...sheet.querySelectorAll('.field,.worktable input,.workdesc')];
      for(const el of controls){
        let value=(el.value||'').trim();if(!value)continue;
@@ -5739,9 +5953,9 @@ function updateFormView(){
          if(m)value=m[1].padStart(2,'0')+'.'+m[2].padStart(2,'0')+'.'+m[3].slice(-2);
        }
        const r=el.getBoundingClientRect(),x=(r.left-sr.left)*sx,y=(r.top-sr.top)*sy,w=r.width*sx,h=r.height*sy;
-       const fs=docFontPt;
+       const fs=abFontPt;
        const pad=el.classList.contains('workdesc')?2.0:(el.dataset.dateField==='true'&&el.closest('.worktable')?1.8:2.8);
-       const maxChars=el.tagName==='TEXTAREA'?PDF_MAX_CHARS:Math.max(1,Math.floor((w-pad*2)/(fs*.51)));
+       const maxChars=el.tagName==='TEXTAREA'?abMetrics.chars:Math.max(1,Math.floor((w-pad*2)/(fs*.51)));
        let lines=[];
        if(el.tagName==='TEXTAREA'){
          const rawParts=value.split(/\r?\n/);
@@ -5750,7 +5964,7 @@ function updateFormView(){
        const lineH=el.tagName==='TEXTAREA'?(fs*1.15):(fs*1.28);
        let baseline=el.tagName==='TEXTAREA'?(pageH-y-fs*0.98):(pageH-(y+(h+fs*.68)/2));
        for(let i=0;i<lines.length;i++){
-         if(el.tagName==='TEXTAREA'&&i>=PDF_MAX_LINES)break;
+         if(el.tagName==='TEXTAREA'&&i>=abMetrics.lines)break;
          pdfText(lines[i],x+pad,baseline-i*lineH,fs);
        }
      }
@@ -5937,11 +6151,25 @@ function updateFormView(){
    setTimeout(()=>URL.revokeObjectURL(url),30000);
  }
 
+ let clearProtoSigAfterPrint=false;
+ window.addEventListener('afterprint',()=>{
+   if(clearProtoSigAfterPrint){
+     clearProtoSigAfterPrint=false;
+     clearSignatureOnly();
+     showToast('Protokoll in Historie gespeichert. Unterschrift gelöscht.');
+   }
+ });
+
  document.getElementById('savePdfBtn').addEventListener('click',async()=>{
     if(PROTO_FORM_IDS.includes(formSelector.value)){
+      await recordPdfInHistory(null,filename(),2);
       document.body.classList.remove('print-landscape','print-heizung','print-aufmass','arbeitsbericht-with-aufmass');
       document.body.classList.add('print-proto');
-      showToast('Als PDF speichern: Im Druckdialog "Als PDF speichern" wählen (A4, 2 Seiten).');
+      clearProtoSigAfterPrint=true;
+      const hint=isIosDevice
+        ?'In Historie gespeichert. iOS: Im Druckdialog oben auf Teilen (↑) tippen oder Vorschau aufziehen → „In Dateien sichern“.'
+        :'In Historie gespeichert. Im Druckdialog „Als PDF speichern“ wählen (A4, 2 Seiten).';
+      showToast(hint);
       setTimeout(()=>window.print(),150);
       return;
     }
@@ -5988,7 +6216,12 @@ function updateFormView(){
    showToast('📋 Kopiert: '+clipboardRecipients+' (Im Feld „An“ einfügen)');
 
    if(PROTO_FORM_IDS.includes(formSelector.value)){
-     showToast('📋 Kopiert: '+clipboardRecipients+' — Protokoll über Druckdialog als PDF speichern (A4, 2 Seiten) & anhängen.');
+     await recordPdfInHistory(null,name,2);
+     clearProtoSigAfterPrint=true;
+     const hint=isIosDevice
+       ?('📋 Kopiert: '+clipboardRecipients+' — In Historie gespeichert. iOS: Im Druckdialog oben auf Teilen (↑) tippen → Mail wählen.')
+       :('📋 Kopiert: '+clipboardRecipients+' — In Historie gespeichert. Im Druckdialog als PDF speichern (A4, 2 Seiten) & anhängen.');
+     showToast(hint);
      document.body.classList.remove('print-landscape','print-heizung','print-aufmass','arbeitsbericht-with-aufmass');
      document.body.classList.add('print-proto');
      setTimeout(()=>window.print(),250);
@@ -6036,7 +6269,12 @@ function updateFormView(){
    const msgText=docLabel+': '+title+' ('+OFFICE_EMAIL+')';
 
    if(PROTO_FORM_IDS.includes(formSelector.value)){
-     showToast('Protokoll im Druckdialog „Als PDF speichern“ (A4, 2 Seiten) und danach per WhatsApp senden.');
+     await recordPdfInHistory(null,name,2);
+     clearProtoSigAfterPrint=true;
+     const hint=isIosDevice
+       ?'In Historie gespeichert. iOS: Im Druckdialog oben auf Teilen (↑) tippen → WhatsApp wählen.'
+       :'In Historie gespeichert. Im Druckdialog „Als PDF speichern“ (A4, 2 Seiten) und danach per WhatsApp senden.';
+     showToast(hint);
      document.body.classList.remove('print-landscape','print-heizung','print-aufmass','arbeitsbericht-with-aufmass');
      document.body.classList.add('print-proto');
      setTimeout(()=>window.print(),250);
@@ -6322,7 +6560,10 @@ function updateFormView(){
      if(/^Fabrik-Nr-/i.test(hwKey))return false;
      return true;
    }
-   if(el.classList&&el.classList.contains('notes-area')&&el.dataset.protoField)return true;
+   if(el.dataset.protoField){
+     if(el.classList&&el.classList.contains('notes-area'))return true;
+     if(/_wt_zeit_\d+$/i.test(el.dataset.protoField))return true;
+   }
    return false;
  }
 
@@ -6475,6 +6716,25 @@ function updateFormView(){
    const res=computeSmartListContinuation(before);
    if(!res.handled)return;
    e.preventDefault();
+   if(ta.classList&&ta.classList.contains('notes-area')&&ta.clientHeight>=10){
+     const prevVal=ta.value;
+     ta.value=res.newBefore+res.insert+after;
+     const overflows=ta.scrollHeight>ta.clientHeight+1;
+     if(overflows){
+       ta.value=prevVal;
+       try{ta.setSelectionRange(selStart,selEnd)}catch(_){}
+       if(Date.now()-lastProtoNotesToastAt>1600){
+         lastProtoNotesToastAt=Date.now();
+         showToast('Maximale Zeilenanzahl im Feld Notizen erreicht.');
+       }
+       return;
+     }
+     lastSmartEnterTs=Date.now();
+     const pos=res.newBefore.length+res.insert.length;
+     ta.setSelectionRange(pos,pos);
+     ta.dispatchEvent(new Event('input',{bubbles:true}));
+     return;
+   }
    lastSmartEnterTs=Date.now();
    ta.value=res.newBefore+res.insert+after;
    const pos=res.newBefore.length+res.insert.length;
@@ -6504,10 +6764,11 @@ function updateFormView(){
      ta.setSelectionRange(pos,pos);
      if(ta.classList.contains('am-maindesc'))enforceAufmassOverflow(true);
      else if(ta.classList.contains('workdesc'))enforcePage1Overflow(document.activeElement===ta);
+     else if(ta.classList.contains('notes-area'))enforceProtoNotesLimit(ta,true);
      saveDraft();
    });
  }
- [workdescPage1,workdescPage2,amMainDesc,amMainDesc2].forEach(bindSmartListHandlers);
+ [workdescPage1,workdescPage2,amMainDesc,amMainDesc2,...(protocolsWrap?protocolsWrap.querySelectorAll('.notes-area'):[])].forEach(bindSmartListHandlers);
 
  function bindKeyboardVoiceCommands(ta){
    if(!ta||ta.dataset.kbVoiceBound==='1')return;
@@ -6521,11 +6782,12 @@ function updateFormView(){
        isApplyingVoiceTransform=false;
        if(ta.classList.contains('am-maindesc'))enforceAufmassOverflow(true);
        else if(ta.classList.contains('workdesc'))enforcePage1Overflow(document.activeElement===ta);
+       else if(ta.classList.contains('notes-area'))enforceProtoNotesLimit(ta,true);
        saveDraft();
      }
    });
  }
- [workdescPage1,workdescPage2,amMainDesc,amMainDesc2].forEach(bindKeyboardVoiceCommands);
+ [workdescPage1,workdescPage2,amMainDesc,amMainDesc2,...(protocolsWrap?protocolsWrap.querySelectorAll('.notes-area'):[])].forEach(bindKeyboardVoiceCommands);
 
  function insertDictatedSegment(rawTranscript){
    const targetEl=(lastActiveTextTarget&&document.body.contains(lastActiveTextTarget))?lastActiveTextTarget:workdescPage1;
@@ -6846,28 +7108,38 @@ function updateFormView(){
    }
  }
 
- function applyDocumentFontSize(pt){
-   docFontPt=clampFontPt(pt);
-   const m=calcMetricsForPt(docFontPt);
-   PDF_MAX_LINES=m.lines;
-   PDF_MAX_CHARS=m.chars;
-   const px=(docFontPt*(96/72)).toFixed(2)+'px';
-   const _fbm=(()=>{try{return JSON.parse(localStorage.getItem('FUBOSOL_FONT_BY_FORM_V1')||'{}')}catch(e){return {}}})();
-    if(formSelector&&(formSelector.value==='arbeitsbericht'||formSelector.value==='aufmass_material')){
-      _fbm[formSelector.value]=docFontPt;
-      try{localStorage.setItem('FUBOSOL_FONT_BY_FORM_V1',JSON.stringify(_fbm))}catch(e){}
-    }
-    const _abPt=clampFontPt(_fbm.arbeitsbericht!==undefined?_fbm.arbeitsbericht:docFontPt);
-    const _amPt=clampFontPt(_fbm.aufmass_material!==undefined?_fbm.aufmass_material:docFontPt);
-    document.querySelectorAll('.sheet').forEach(s=>s.style.setProperty('--doc-px',(_abPt*96/72).toFixed(2)+'px'));
-    document.querySelectorAll('.aufmass-sheet').forEach(s=>s.style.setProperty('--doc-px',(_amPt*96/72).toFixed(2)+'px'));
+ function applyDocumentFontSize(pt,saveForCurrentForm){
+   const reqPt=clampFontPt(pt);
+   const _fbm=readFontByFormMap();
+   const curForm=(formSelector&&formSelector.value)||'arbeitsbericht';
+   if(saveForCurrentForm){
+     if(curForm==='arbeitsbericht'||curForm==='aufmass_material'){
+       _fbm[curForm]=reqPt;
+       try{localStorage.setItem(FONT_BY_FORM_KEY,JSON.stringify(_fbm))}catch(e){}
+     }
+   }else if(_fbm.arbeitsbericht===undefined&&_fbm.aufmass_material===undefined){
+     _fbm.arbeitsbericht=reqPt;
+     _fbm.aufmass_material=reqPt;
+     try{localStorage.setItem(FONT_BY_FORM_KEY,JSON.stringify(_fbm))}catch(e){}
+   }
+   const _abPt=clampFontPt(_fbm.arbeitsbericht!==undefined?_fbm.arbeitsbericht:reqPt);
+   const _amPt=clampFontPt(_fbm.aufmass_material!==undefined?_fbm.aufmass_material:reqPt);
+   docFontPt=(curForm==='aufmass_material')?_amPt:_abPt;
+   const mAb=calcMetricsForPt(_abPt);
+   PDF_MAX_LINES=mAb.lines;
+   PDF_MAX_CHARS=mAb.chars;
+   document.querySelectorAll('.sheet').forEach(s=>s.style.setProperty('--doc-px',(_abPt*96/72).toFixed(2)+'px'));
+   document.querySelectorAll('.aufmass-sheet').forEach(s=>s.style.setProperty('--doc-px',(_amPt*96/72).toFixed(2)+'px'));
    let dynPrintStyle=document.getElementById('dynamicPrintFontStyle');
    if(!dynPrintStyle){
      dynPrintStyle=document.createElement('style');
      dynPrintStyle.id='dynamicPrintFontStyle';
      document.head.appendChild(dynPrintStyle);
    }
-   dynPrintStyle.textContent='@media print{.field,.worktable input,.workdesc,.top-select,.bottom-select,.aufmass-sheet .am-field,.aufmass-sheet .am-maindesc{font-size:'+docFontPt.toFixed(1)+'pt!important}}';
+   dynPrintStyle.textContent='@media print{.field,.worktable input,.workdesc,.top-select,.bottom-select{font-size:'+_abPt.toFixed(1)+'pt!important}.aufmass-sheet .am-field,.aufmass-sheet .am-maindesc{font-size:'+_amPt.toFixed(1)+'pt!important}}';
+   if(docFontSizePtInput&&(curForm==='arbeitsbericht'||curForm==='aufmass_material')){
+     docFontSizePtInput.value=docFontPt.toFixed(1);
+   }
    updateFontPreviewLabel(docFontPt);
    enforcePage1Overflow(false);
    if(typeof enforceAufmassOverflow==='function')enforceAufmassOverflow(false);
@@ -6944,7 +7216,7 @@ function updateFormView(){
      geminiDirectModelSelect.value=gOpts.includes(savedGmModel)?savedGmModel:'gemini-3.8-flash';
    }
    updateAiProviderRowsVisibility();
-   applyDocumentFontSize(savedPt);
+   applyDocumentFontSize(savedPt,false);
  }
 
  function persistUserSettings(cfg){
@@ -6980,7 +7252,7 @@ function updateFormView(){
 
    defaultTechFirstName=cleanFirst;
    defaultTechLastName=cleanLast;
-   applyDocumentFontSize(cleanPt);
+   applyDocumentFontSize(cleanPt,true);
    applyDefaultTechnicianIfEmpty(prevLast,true);
    applyDefaultHeizungTechnicianIfEmpty(prevLast,true);
    applyDefaultProtoTechnicianIfEmpty(prevLast,true);
@@ -7333,14 +7605,23 @@ function updateFormView(){
    if(!parsed||typeof parsed!=='object'||!parsed.form_type){
      throw new Error('Formulartyp konnte nicht eindeutig erkannt werden.');
    }
-   const validTypes=new Set(['arbeitsbericht','lohnwoche','heizung_wartung','aufmass_material']);
+   const validTypes=new Set(['arbeitsbericht','lohnwoche','heizung_wartung','aufmass_material',...PROTO_FORM_IDS]);
    const fType=validTypes.has(parsed.form_type)?parsed.form_type:'arbeitsbericht';
    const fields=(parsed.fields&&typeof parsed.fields==='object')?parsed.fields:{};
 
    formSelector.value=fType;
    updateFormView();
+   clearActiveHistoryId(activeHistoryKey());
 
    if(fType==='arbeitsbericht'){
+     getAllAbSheets().forEach((sh,idx)=>{
+       const ta=sh.querySelector('.workdesc');
+       if(ta)ta.value='';
+       if(idx>0){
+         delete sh.dataset.explicitOpen;
+         sh.classList.add('hidden-page');
+       }
+     });
      Object.entries(fields).forEach(([k,v])=>{
        if(v===null||v===undefined)return;
        const valStr=String(v).trim();
@@ -7388,6 +7669,14 @@ function updateFormView(){
      }
      applyDefaultHeizungTechnicianIfEmpty();
    }else if(fType==='aufmass_material'){
+     getAllAufmassSheets().forEach((sh,idx)=>{
+       const ta=sh.querySelector('.am-maindesc');
+       if(ta)ta.value='';
+       if(idx>0){
+         delete sh.dataset.explicitOpen;
+         sh.classList.add('hidden-page');
+       }
+     });
      Object.entries(fields).forEach(([k,v])=>{
        if(v===null||v===undefined)return;
        const valStr=String(v).trim();
@@ -7397,6 +7686,44 @@ function updateFormView(){
      });
      syncAufmassPage2Fields();
      enforceAufmassOverflow(false);
+   }else if(PROTO_FORM_IDS.includes(fType)&&protocolsWrap){
+     const grp=protocolsWrap.querySelector('.proto-group[data-proto="'+fType+'"]');
+     if(grp){
+       grp.querySelectorAll('[data-proto-field]').forEach(el=>{
+         if(el.type==='checkbox')el.checked=false;
+         else el.value='';
+       });
+       const headerKeyMap={
+         'Baustelle-1':fType+'_baustelle_1','Baustelle-2':fType+'_baustelle_2','Baustelle-3':fType+'_baustelle_3',
+         'Auftraggeber-1':fType+'_auftraggeber_1','Auftraggeber-2':fType+'_auftraggeber_2','Auftraggeber-3':fType+'_auftraggeber_3',
+         'Rüstzeit':fType+'_anfahrt','Fahrtkilometer':fType+'_km','Fahrtpauschale':fType+'_pauschale',
+         'Ort':fType+'_ort','Datum Unterschrift':fType+'_datum_unterschrift',
+         'Datum-1':fType+'_wt_datum_1','Datum-2':fType+'_wt_datum_2','Datum-3':fType+'_wt_datum_3',
+         'Arbeitszeit von-bis-1':fType+'_wt_zeit_1','Arbeitszeit von-bis-2':fType+'_wt_zeit_2','Arbeitszeit von-bis-3':fType+'_wt_zeit_3',
+         'Arbeitsstunden-1':fType+'_wt_std_1','Arbeitsstunden-2':fType+'_wt_std_2','Arbeitsstunden-3':fType+'_wt_std_3',
+         'Monteurzahl-1':fType+'_wt_anzahl_1','Monteurzahl-2':fType+'_wt_anzahl_2','Monteurzahl-3':fType+'_wt_anzahl_3',
+         'Name des Monteurs-1':fType+'_wt_name_1','Name des Monteurs-2':fType+'_wt_name_2','Name des Monteurs-3':fType+'_wt_name_3'
+       };
+       Object.entries(fields).forEach(([k,v])=>{
+         if(v===null||v===undefined)return;
+         if(k==='Notizen'||k==='Bemerkungen'){
+           const notesTa=grp.querySelector('.notes-area');
+           if(notesTa){notesTa.value=String(v).trim();enforceProtoNotesLimit(notesTa,false)}
+           return;
+         }
+         const mappedKey=headerKeyMap[k]||k;
+         const el=grp.querySelector('[data-proto-field="'+mappedKey+'"]');
+         if(!el)return;
+         if(el.type==='checkbox')el.checked=(v===true||String(v).toLowerCase()==='true'||String(v).toLowerCase()==='ja');
+         else el.value=String(v).trim();
+       });
+       for(let r=1;r<=3;r++){
+         const tEl=grp.querySelector('[data-proto-field="'+fType+'_wt_zeit_'+r+'"]');
+         const hEl=grp.querySelector('[data-proto-field="'+fType+'_wt_std_'+r+'"]');
+         if(tEl&&tEl.value.trim()&&hEl&&!hEl.value.trim())applyTimeFieldUpdate(tEl,hEl,null);
+       }
+     }
+     applyDefaultProtoTechnicianIfEmpty();
    }
 
    saveDraft();
@@ -7434,7 +7761,8 @@ function updateFormView(){
      const visionPrompt=[
        'Du bist ein präziser Dokumenten-Scanner für die deutsche SHK-/Klima-/Elektro-Fachfirma Fubosol Heiztechnik GmbH.',
        'Analysiere das Foto dieses handschriftlich ausgefüllten Papierformulars.',
-       'SCHRITT 1: Erkenne anhand der Überschrift und Tabellenstruktur, welches der 4 Fubosol-Formulare abgebildet ist:',
+       'SCHRITT 1: Erkenne anhand der Überschrift und Tabellenstruktur, welches der 10 Fubosol-Formulare abgebildet ist:',
+       '- "klima_inbetriebnahme": "Klimaanlage – Inbetriebnahmeprotokoll", "klima_wartung": "Klimaanlage – Wartungsprotokoll", "waermepumpe_inbetriebnahme": "Wärmepumpe – Inbetriebnahmeprotokoll", "waermepumpe_wartung": "Wärmepumpe – Wartungsprotokoll", "lueftung_inbetriebnahme": "Lüftungsanlage – Inbetriebnahmeprotokoll", "lueftung_wartung": "Lüftungsanlage – Wartungsprotokoll" (bei diesen 6 Protokollen nutze für Kopffelder Baustelle-1..3, Auftraggeber-1..3, Rüstzeit, Fahrtkilometer, Fahrtpauschale, Datum-1..3, Arbeitszeit von-bis-1..3, Arbeitsstunden-1..3, Monteurzahl-1..3, Name des Monteurs-1..3, Ort, Datum Unterschrift sowie "Notizen" für das Notizfeld).',
        '- "arbeitsbericht": Überschrift "Arbeits- und Regiebericht" (oben rechts: Rüstzeit, Fahrtkilometer, Fahrtpauschale; 6 Arbeitszeilen; großes Feld "Ausgeführte Arbeiten/Material"; unten: Arbeit erledigt / Neuer Termin erforderlich).',
        '- "lohnwoche": Querformat-Stundenzettel mit Überschrift "Name" und "Lohnwoche vom ... bis ..." sowie 6 Tagesblöcken à 5 Zeilen (Datum, von, bis, davon Reisezeit, Std./Tag, wo gearbeitet?, mit wem?, darüber Arbeitsbericht, Abrechnungsvermerke).',
        '- "heizung_wartung": Überschrift "Wartungs- und Regiebericht" (3 Arbeitszeilen; links Anlagendaten: Anlagenart, Baujahr, Hersteller, Typ, Leistung, Fabrik-Nr.; rechts Messtabelle Stufe 1 / Stufe 2: Abgastemperatur, O2, CO2, CO, ETA, Düse, Ionisationsspannung, Gas-/Öldruck; unten 8 Materialzeilen + Festgestellte Mängel).',
@@ -7906,10 +8234,23 @@ function updateFormView(){
    saveHistoryOnlyBtn.addEventListener('click',async(e)=>{
      e.preventDefault();
      e.stopPropagation();
-     await recordPdfInHistory(null,null,null);
+     let blob=null,pagesCount=null;
+     const name=filename();
+     if(!PROTO_FORM_IDS.includes(formSelector.value)){
+       try{
+         const res=await makePdfBlob();
+         blob=res.blob;
+         pagesCount=res.pagesCount;
+       }catch(err){}
+     }
+     const rec=await recordPdfInHistory(blob,name,pagesCount);
      const histDet=document.getElementById('historyDetails');
      if(histDet)histDet.open=true;
-     showToast('💾 '+getFormDocLabelForShare()+' in der Historie gespeichert.');
+     if(rec&&rec.updated){
+       showToast('🔄 '+getFormDocLabelForShare()+' in der Historie aktualisiert (überschrieben).');
+     }else{
+       showToast('💾 '+getFormDocLabelForShare()+' in der Historie gespeichert.');
+     }
    });
  }
  loadUserSettings();
