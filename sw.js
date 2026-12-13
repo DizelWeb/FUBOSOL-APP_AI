@@ -1,4 +1,4 @@
-const CACHE_NAME = 'fubosol-app-v2_Pro';
+const CACHE_NAME = 'fubosol-app-v54';
 const ASSETS = [
   './',
   './index.html',
@@ -6,13 +6,20 @@ const ASSETS = [
   './icon-192.png',
   './icon-512.png',
   './form-arbeitsbericht.png',
-  './form-bilder.png'
+  './form-bilder.png',
+  './form-wartungsbericht.png',
+  './form-aufmas.png',
+  './form-naglowek.png',
+  './form-naglowek-azeit.png',
+  './stopka.png'
 ];
 
 self.addEventListener('install', (event) => {
   self.skipWaiting();
   event.waitUntil(
-    caches.open(CACHE_NAME).then((cache) => cache.addAll(ASSETS))
+    caches.open(CACHE_NAME).then((cache) =>
+      Promise.allSettled(ASSETS.map((url) => cache.add(url)))
+    )
   );
 });
 
@@ -30,19 +37,22 @@ self.addEventListener('activate', (event) => {
 });
 
 self.addEventListener('fetch', (event) => {
-  if (event.request.method !== 'GET') return;
+  const req = event.request;
+  if (req.method !== 'GET') return;
+
+  const url = new URL(req.url);
+  if (url.origin !== self.location.origin) return;
+  if (url.searchParams.has('key') || url.searchParams.has('logout')) return;
 
   event.respondWith(
-    fetch(event.request)
+    fetch(req)
       .then((networkResponse) => {
-        if (networkResponse && networkResponse.ok) {
+        if (networkResponse && networkResponse.status === 200 && networkResponse.type === 'basic') {
           const responseClone = networkResponse.clone();
-          caches.open(CACHE_NAME).then((cache) => {
-            cache.put(event.request, responseClone);
-          });
+          caches.open(CACHE_NAME).then((cache) => cache.put(req, responseClone));
         }
         return networkResponse;
       })
-      .catch(() => caches.match(event.request))
+      .catch(() => caches.match(req))
   );
 });
