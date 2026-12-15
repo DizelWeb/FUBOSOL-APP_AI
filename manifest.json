@@ -1,6 +1,6 @@
 {
-  "name": "FUBOSOL",
-  "short_name": "FUBOSOL",
+  "name": "FUBOSOL AI",
+  "short_name": "FUBOSOL AI",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
