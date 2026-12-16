@@ -541,7 +541,7 @@ header{width:100%;max-width:100%}
     <summary>ℹ️ Anleitung &amp; Funktionen anzeigen (Hilfe)</summary>
     <ul>
       <li><strong>10 Formulare (Auswahl oben links):</strong> <em>Arbeits- und Regiebericht</em>, <em>Lohnwoche / Stundennachweis</em>, <em>Aufmaß / Material</em>, <em>Heizungsanlage Wartungsprotokoll</em> sowie 6 zweistufige <em>Inbetriebnahme- &amp; Wartungsprotokolle</em> (Klima, Wärmepumpe, Lüftung). Jedes Formular speichert Eingaben, Dokumentgröße und Historie getrennt lokal auf dem Gerät.</li>
-      <li><strong>Dokumentgröße (100 % – 250 %) &amp; Schriftgröße (⚙️):</strong> Die Dokumentgröße startet bei 100 % (volle Bildschirmbreite) und wird für jedes Formular dauerhaft separat gemerkt. Hinter dem Zahnrad-Symbol (⚙️) unten rechts stellen Sie Standard-Monteur (Vor- und Nachname), die Schriftgröße getrennt für <em>Arbeitsbericht</em> und <em>Aufmaß / Material</em> (9–12 pt) sowie ein Einstellungs-Backup ein.</li>
+      <li><strong>Dokumentgröße (100 % – 250 %) &amp; Schriftgröße (⚙️):</strong> Die Dokumentgröße startet bei 100 % (volle Bildschirmbreite) und wird für jedes Formular dauerhaft separat gemerkt. Hinter dem Zahnrad-Symbol (⚙️) unten rechts stellen Sie Standard-Monteur (Vor- und Nachname) sowie die Schriftgröße getrennt für <em>Arbeitsbericht</em> und <em>Aufmaß / Material</em> (9–12 pt) ein.</li>
       <li><strong>Lohnwoche / Stundennachweis (6 Tage × 5 Zeilen):</strong> Nach Eingabe von <em>„Lohnwoche vom“</em> und <em>„bis“</em> werden die passenden Tagesdaten automatisch in die Blöcke eingetragen. Eingaben in <em>„von / bis“</em> (z. B. <code>7</code> → <code>07:00</code>, <code>1230</code> → <code>12:30</code>) berechnen Zeilen-, Tages- (<code>Σ</code>) und Wochenstunden automatisch. Die Kalenderwoche (KW) in der Historie richtet sich nach dem im Formular eingetragenen Datum.</li>
       <li><strong>Dynamische Folgeseiten &amp; Aufmaß-Anhang:</strong> Im <em>Arbeits- und Regiebericht</em> sowie in <em>Aufmaß / Material</em> öffnen sich bei Bedarf automatisch bis zu 15 Folgeseiten. Zusätzlich kann <em>Aufmaß / Material</em> direkt an den Arbeitsbericht angehängt und mit der Unterschrift (⤵) synchronisiert werden.</li>
       <li><strong>Fotodokumentation:</strong> Im <em>Arbeitsbericht</em>, <em>Wartungsprotokoll Heizung</em> und <em>Aufmaß / Material</em> lassen sich Fotos per Kamera oder Galerie anfügen, um 90° drehen, per Zoom/Verschieben zuschneiden und kommentieren – sie werden automatisch als PDF-Folgeseiten mit Zeitstempel erzeugt.</li>
@@ -2050,7 +2050,7 @@ header{width:100%;max-width:100%}
     <div class="dialog-head" style="display:flex;align-items:center;justify-content:space-between;gap:8px">
       <div>
         <h2 id="backupModalTitle">💾 Datensicherung (Backup &amp; Wiederherstellung)</h2>
-        <p>Sichern Sie Ihre Formulardaten ohne Fotos (.json) lokal oder per E-Mail / Cloud</p>
+        <p>Sichern Sie Ihre Formulardaten ohne Fotos &amp; Unterschriften (.json) lokal oder per E-Mail / Cloud</p>
       </div>
       <button type="button" class="secondary" id="closeBackupTopBtn" aria-label="Schließen">✕</button>
     </div>
@@ -2067,8 +2067,8 @@ header{width:100%;max-width:100%}
       </div>
 
       <div class="settings-card">
-        <h3>🗂️ 2. Backup: Alle anderen Formulare (ohne Fotos)</h3>
-        <p class="settings-note" style="margin-top:0;margin-bottom:8px">Sichert Arbeitsberichte, Aufmaß, Wartungs- &amp; Inbetriebnahmeprotokolle sowie Ihre Einstellungen – <strong>Fotos werden automatisch übersprungen</strong>.</p>
+        <h3>🗂️ 2. Backup: Alle anderen Formulare (ohne Fotos &amp; Unterschriften)</h3>
+        <p class="settings-note" style="margin-top:0;margin-bottom:8px">Sichert Arbeitsberichte, Aufmaß, Wartungs- &amp; Inbetriebnahmeprotokolle sowie Ihre Einstellungen – <strong>Fotos und Kundenunterschriften werden automatisch übersprungen (DSGVO)</strong>.</p>
         <div class="settings-row" style="justify-content:flex-start;gap:6px">
           <button type="button" class="secondary" id="bkOtherLocalBtn">📁 Ordner wählen &amp; speichern</button>
           <button type="button" class="primary" id="bkOtherShareBtn">📤 Teilen (E-Mail / Drive / WA)</button>
@@ -2090,7 +2090,7 @@ header{width:100%;max-width:100%}
     <div class="dialog-head" style="display:flex;align-items:center;justify-content:space-between;gap:8px">
       <div>
         <h2 id="settingsModalTitle">⚙️ Einstellungen</h2>
-        <p>Schriftgröße, Standard-Monteur, KI-Schlüssel &amp; Konfigurations-Backup</p>
+        <p>Schriftgröße, Standard-Monteur &amp; KI-Schlüssel</p>
       </div>
       <button type="button" class="secondary" id="closeSettingsTopBtn" aria-label="Schließen">✕</button>
     </div>
@@ -2167,19 +2167,6 @@ header{width:100%;max-width:100%}
         <p class="settings-note">Alle 3 API-Keys werden dauerhaft lokal gespeichert. Du kannst oben jederzeit zwischen den Anbietern wechseln. Tipp: <code>openrouter/auto</code> wählt auf OpenRouter automatisch ein verfügbares Modell.</p>
       </div>
 
-      <div class="settings-card">
-        <h3>💾 Backup / Einstellungen übertragen</h3>
-        <div class="settings-row" style="justify-content:flex-start">
-          <button type="button" class="secondary" id="exportSettingsBtn">📋 Einstellungen kopieren</button>
-          <button type="button" class="secondary" id="toggleImportBoxBtn">📥 Backup einfügen</button>
-        </div>
-        <div id="importSettingsWrap" style="display:none;margin-top:8px">
-          <textarea id="importSettingsInput" rows="3" placeholder="Hier den kopierten Backup-Code einfügen..." style="width:100%;font:inherit;font-size:11.5px;padding:6px;border:1px solid #cbd0d7;border-radius:6px;resize:vertical"></textarea>
-          <div style="margin-top:6px;display:flex;justify-content:flex-end">
-            <button type="button" class="primary" id="applyImportSettingsBtn">Backup übernehmen</button>
-          </div>
-        </div>
-      </div>
     </div>
     <div class="dialog-actions" style="justify-content:space-between;border-top:1px solid #eee">
       <button type="button" class="secondary" id="closeSettingsBtn">Abbrechen</button>
@@ -2224,7 +2211,7 @@ header{width:100%;max-width:100%}
         <li><strong>Standard-Monteur:</strong> Tragen Sie einmalig Ihren Vor- und Nachnamen ein. Der Nachname wird automatisch im Arbeitsbericht und in Wartungsprotokollen vorbelegt, der volle Name in der <em>Lohnwoche</em>.</li>
         <li><strong>Schriftgröße (9,0 – 12,0 pt):</strong> Kann getrennt für <em>Arbeits- und Regiebericht</em> sowie <em>Aufmaß / Material</em> eingestellt werden.</li>
         <li><strong>Dokumentgröße (100 % – 250 %):</strong> Über den Schieberegler oder <code>−</code> / <code>+</code> unter dem Formular zoomen Sie das Dokument stufenlos. Die gewählte Größe wird für jedes Formular einzeln gespeichert.</li>
-        <li><strong>Backup:</strong> Über <em>„Einstellungen kopieren“</em> / <em>„Backup einfügen“</em> lassen sich Ihre Einstellungen jederzeit auf ein anderes Gerät übertragen.</li>
+        <li><strong>Datensicherung (Backup):</strong> Über das Datenbank-Symbol (unten rechts neben <strong>?</strong>) sichern Sie Ihre <em>Lohnwoche</em> sowie alle anderen Formulare und Einstellungen getrennt (ohne Fotos und Kundenunterschriften).</li>
       </ul>
 
       <h3>3. Alle 10 Formulare (Auswahl oben links)</h3>
@@ -2416,7 +2403,7 @@ header{width:100%;max-width:100%}
 </div>
 <script>
 (()=>{
- const OFFICE_EMAIL='info@fubosol.de',LOHNWOCHE_EMAIL='regiebericht@fubosol.de',STORAGE_KEY='fubosol_report_data',HISTORY_KEY='fubosol_pdf_history_v1',MAX_HISTORY=30;
+ const OFFICE_EMAIL='info@fubosol.de',LOHNWOCHE_EMAIL='regiebericht@fubosol.de',STORAGE_KEY='fubosol_report_data',HISTORY_KEY='fubosol_pdf_history_v1',MAX_HISTORY=30,HISTORY_RETENTION_DAYS=30;
  const SETTINGS_STORAGE_KEY='fubosol_user_settings_v1';
  (function initLw14dReminder(){
    const KEY='fubosol_last_lw_email_ts';
@@ -4868,6 +4855,60 @@ function updateFormView(){
    };
  }
 
+ function stripSignaturesFromSnapshot(snap){
+   if(!snap||typeof snap!=='object')return snap;
+   const clone=JSON.parse(JSON.stringify(snap));
+   clone.sigImg='';
+   clone.hwSigImg='';
+   clone.amSigImg='';
+   clone.protoSigs={};
+   if(clone.standaloneAufmassState&&typeof clone.standaloneAufmassState==='object'){
+     clone.standaloneAufmassState.sigImg='';
+   }
+   if(clone.attachedAufmassState&&typeof clone.attachedAufmassState==='object'){
+     clone.attachedAufmassState.sigImg='';
+   }
+   return clone;
+ }
+
+ async function enforceHistoryRetention(formKey){
+   if(!formKey||formKey==='fubosol_pdf_history_lohnwoche_v1')return;
+   try{
+     const list=await idbGetAllForForm(formKey);
+     const cutoff=Date.now()-HISTORY_RETENTION_DAYS*24*60*60*1000;
+     const activeId=getActiveHistoryId(formKey);
+     for(let i=0;i<list.length;i++){
+       const it=list[i];
+       const tooOld=Boolean(it.ts&&it.ts<cutoff);
+       const overLimit=(i>=MAX_HISTORY);
+       if(tooOld||overLimit){
+         await idbDeleteEntry(it.id);
+         if(activeId&&it.id===activeId)clearActiveHistoryId(formKey);
+       }
+     }
+   }catch(e){}
+ }
+
+ async function pruneAllCustomerHistoriesOnce(){
+   try{
+     const db=await openHistoryDb();
+     const all=await new Promise((resolve,reject)=>{
+       const tx=db.transaction(IDB_STORE,'readonly');
+       const req=tx.objectStore(IDB_STORE).getAll();
+       req.onsuccess=()=>resolve((req.result||[]).filter(x=>x&&x.id!=='__fubosol_active_draft__'));
+       req.onerror=()=>reject(req.error);
+     });
+     const keys=new Set();
+     all.forEach(it=>{
+       const fk=it.formKey||HISTORY_KEY;
+       if(fk!=='fubosol_pdf_history_lohnwoche_v1')keys.add(fk);
+     });
+     for(const fk of keys){
+       await enforceHistoryRetention(fk);
+     }
+   }catch(e){}
+ }
+
  async function recordPdfInHistory(blob,fileName,pagesCount){
    try{
      const fk=activeHistoryKey();
@@ -4887,7 +4928,7 @@ function updateFormView(){
        const bisV=(document.getElementById('lwBisInput')?.value||'').trim();
        const dateVal=[vomV,bisV].filter(Boolean).join(' – ');
        const totH=(document.getElementById('lwTotalHours')?.value||'0').trim()||'0';
-       const snapLw=collectSnapshot();
+       const snapLw=stripSignaturesFromSnapshot(collectSnapshot());
        const dtStart=parseLohnwocheStartDate({snapshot:snapLw,dateVal});
        const kwNum=getIsoWeekNumber(dtStart);
        const autoFileName=fileName||filename();
@@ -4927,7 +4968,7 @@ function updateFormView(){
          dateVal,
          hoursSum:hoursSum?String(parseFloat(hoursSum.toFixed(2))):'0',
          pdfBlob:blob||null,
-         snapshot:collectSnapshot()
+         snapshot:stripSignaturesFromSnapshot(collectSnapshot())
        };
      }else if(formSelector.value==='heizung_wartung'){
        const getHw=(k)=>(sheetHeizung?.querySelector('[data-hw-field="'+k+'"]')?.value||'').trim();
@@ -4950,7 +4991,7 @@ function updateFormView(){
          dateVal,
          hoursSum:hoursSum?String(parseFloat(hoursSum.toFixed(2))):'0',
          pdfBlob:blob||null,
-         snapshot:collectSnapshot()
+         snapshot:stripSignaturesFromSnapshot(collectSnapshot())
        };
      }else if(formSelector.value==='aufmass_material'){
        const getAm=(k)=>(sheetAufmass?.querySelector('[data-am-field="'+k+'"]')?.value||'').trim();
@@ -4969,7 +5010,7 @@ function updateFormView(){
          dateVal,
          hoursSum:'0',
          pdfBlob:blob||null,
-         snapshot:collectSnapshot()
+         snapshot:stripSignaturesFromSnapshot(collectSnapshot())
        };
      }else{
        const baustelle=[1,2,3].map(n=>(getFieldOnPage1('Baustelle-'+n)?.value||'').trim()).filter(Boolean).join(' ');
@@ -4992,12 +5033,13 @@ function updateFormView(){
          dateVal,
          hoursSum:hoursSum?String(parseFloat(hoursSum.toFixed(2))):'0',
          pdfBlob:blob||null,
-         snapshot:collectSnapshot()
+         snapshot:stripSignaturesFromSnapshot(collectSnapshot())
        };
      }
 
      setActiveHistoryId(fk,entryId);
      await idbPutEntry(entry);
+     await enforceHistoryRetention(fk);
      await renderPdfHistory();
      return {id:entryId,updated:isUpdate};
    }catch(e){
@@ -5071,11 +5113,9 @@ function updateFormView(){
            else el.value=(v!==undefined&&v!==null)?v:'';
          });
          grp.querySelectorAll('.proto-sign-target').forEach(t=>{
-           const src=s.protoSigs&&s.protoSigs[t.dataset.protoSign];
            const im=t.querySelector('img');
            if(!im)return;
-           if(src){im.src=src;im.hidden=false;t.classList.add('signed')}
-           else{im.removeAttribute('src');im.hidden=true;t.classList.remove('signed')}
+           im.removeAttribute('src');im.hidden=true;t.classList.remove('signed');
          });
        }
      }
@@ -5085,8 +5125,7 @@ function updateFormView(){
        el.value=s.hwFields&&s.hwFields[el.dataset.hwField]!==undefined?s.hwFields[el.dataset.hwField]:'';
      });
      if(hwSigImg&&hwSignTarget){
-       if(s.hwSigImg){hwSigImg.src=s.hwSigImg;hwSigImg.hidden=false;hwSignTarget.classList.add('signed')}
-       else{hwSigImg.removeAttribute('src');hwSigImg.hidden=true;hwSignTarget.classList.remove('signed')}
+       hwSigImg.removeAttribute('src');hwSigImg.hidden=true;hwSignTarget.classList.remove('signed');
      }
      document.getElementById('clientEmail').value=s.email||'';
      if(s.sigScale){scale.value=s.sigScale;updateScale()}
@@ -5098,7 +5137,7 @@ function updateFormView(){
        photosByForm.heizung_wartung=[];
      }
    }else if(targetForm==='aufmass_material'){
-     standaloneAufmassState={fields:s.amFields||{},sigImg:s.amSigImg||''};
+     standaloneAufmassState={fields:s.amFields||{},sigImg:''};
      activeAufmassContext='standalone';
      writeAufmassDomState(standaloneAufmassState);
      document.getElementById('clientEmail').value=s.email||'';
@@ -5128,13 +5167,13 @@ function updateFormView(){
      document.querySelectorAll('[data-field]').forEach(el=>{
        el.value=s.fields&&s.fields[el.dataset.field]!==undefined?s.fields[el.dataset.field]:'';
      });
-     attachedAufmassState={fields:s.amFields||{},sigImg:s.amSigImg||''};
+     attachedAufmassState={fields:s.amFields||{},sigImg:''};
      activeAufmassContext='attached';
      writeAufmassDomState(attachedAufmassState);
      attachAufmassToArbeitsbericht=Boolean(s.attachAufmass);
      document.getElementById('clientEmail').value=s.email||'';
      if(s.sigScale){scale.value=s.sigScale;updateScale()}
-     setAllAbSignatures(s.sigImg||'');
+     setAllAbSignatures('');
      if(s.photosByForm&&Array.isArray(s.photosByForm.arbeitsbericht)){
        photosByForm.arbeitsbericht=s.photosByForm.arbeitsbericht.map(p=>({...p}));
      }else if(Array.isArray(s.photos)){
@@ -6626,7 +6665,12 @@ function updateFormView(){
  window.addEventListener('afterprint',()=>{
    if(clearProtoSigAfterPrint){
      clearProtoSigAfterPrint=false;
-     showToast('Protokoll in Historie gespeichert.');
+     if(PROTO_FORM_IDS.includes(formSelector.value)){
+       clearSignatureOnly();
+       showToast('Protokoll in Historie gespeichert. Unterschrift gelöscht.');
+     }else{
+       showToast('Protokoll in Historie gespeichert.');
+     }
    }
  });
 
@@ -7564,11 +7608,7 @@ function updateFormView(){
    });
  }
 
- const exportSettingsBtn=document.getElementById('exportSettingsBtn');
- const toggleImportBoxBtn=document.getElementById('toggleImportBoxBtn');
- const importSettingsWrap=document.getElementById('importSettingsWrap');
- const importSettingsInput=document.getElementById('importSettingsInput');
- const applyImportSettingsBtn=document.getElementById('applyImportSettingsBtn');
+
 
  function clampFontPt(val){
    const n=parseFloat(String(val||'9.6').replace(',','.'));
@@ -7771,8 +7811,7 @@ function updateFormView(){
       }
     }
    const settingsSub=settingsModal?settingsModal.querySelector('.dialog-head p'):null;
-   if(settingsSub)settingsSub.textContent=isLw?'Standard-Monteur, KI-Schlüssel & Konfigurations-Backup':'Schriftgröße, Standard-Monteur, KI-Schlüssel & Konfigurations-Backup';
-   if(importSettingsWrap)importSettingsWrap.style.display='none';
+   if(settingsSub)settingsSub.textContent=isLw?'Standard-Monteur & KI-Schlüssel':'Schriftgröße, Standard-Monteur & KI-Schlüssel';
    if(settingsModal){
      settingsModal.classList.add('open');
      document.body.style.overflow='hidden';
@@ -7819,81 +7858,7 @@ function updateFormView(){
    });
  }
 
- if(exportSettingsBtn){
-   exportSettingsBtn.addEventListener('click',async()=>{
-     const creds=getActiveAiCredentials();
-     const backupObj={
-       app:'FUBOSOL-AI',
-       v:2,
-       fontPt:clampFontPt(docFontSizePtInput?docFontSizePtInput.value:docFontPt),
-       defaultTechFirstName:(defaultTechFirstNameInput?defaultTechFirstNameInput.value:defaultTechFirstName).trim(),
-       defaultTechLastName:(defaultTechLastNameInput?defaultTechLastNameInput.value:defaultTechLastName).trim(),
-       provider:creds.provider,
-       openrouterApiKey:creds.orKey,
-       geminiApiKey:creds.gmKey,
-       deepseekApiKey:creds.dsKey,
-       openrouterModel:creds.orModel,
-       geminiDirectModel:creds.gmModel
-     };
-     const ok=await copyToClipboard(JSON.stringify(backupObj));
-     showToast(ok?'📋 Backup-Code (inkl. aller API-Keys) in die Zwischenablage kopiert!':'Kopieren fehlgeschlagen.');
-   });
- }
 
- if(toggleImportBoxBtn&&importSettingsWrap){
-   toggleImportBoxBtn.addEventListener('click',()=>{
-     const shown=importSettingsWrap.style.display==='block';
-     importSettingsWrap.style.display=shown?'none':'block';
-     if(!shown&&importSettingsInput)importSettingsInput.focus();
-   });
- }
-
- if(applyImportSettingsBtn&&importSettingsInput){
-   applyImportSettingsBtn.addEventListener('click',()=>{
-     const raw=importSettingsInput.value.trim();
-     if(!raw){
-       showToast('Bitte zuerst den kopierten Backup-Code einfügen.');
-       return;
-     }
-     try{
-       const parsed=JSON.parse(raw);
-       if(!parsed||typeof parsed!=='object')throw new Error('Ungültiges Format');
-       if(docFontSizePtInput&&parsed.fontPt!==undefined)docFontSizePtInput.value=clampFontPt(parsed.fontPt).toFixed(1);
-       if(defaultTechFirstNameInput&&parsed.defaultTechFirstName!==undefined)defaultTechFirstNameInput.value=parsed.defaultTechFirstName;
-       if(defaultTechLastNameInput&&parsed.defaultTechLastName!==undefined)defaultTechLastNameInput.value=parsed.defaultTechLastName;
-       else if(defaultTechLastNameInput&&parsed.defaultTechnician!==undefined)defaultTechLastNameInput.value=parsed.defaultTechnician;
-
-       if(aiActiveProviderSelect&&parsed.provider)aiActiveProviderSelect.value=parsed.provider;
-       if(openrouterApiKeyInput&&parsed.openrouterApiKey!==undefined)openrouterApiKeyInput.value=parsed.openrouterApiKey;
-       if(geminiApiKeyInput&&parsed.geminiApiKey!==undefined)geminiApiKeyInput.value=parsed.geminiApiKey;
-       if(deepseekApiKeyInput&&parsed.deepseekApiKey!==undefined)deepseekApiKeyInput.value=parsed.deepseekApiKey;
-       if(parsed.apiKey){
-         const k=String(parsed.apiKey).trim();
-         if(k.startsWith('sk-or-')&&openrouterApiKeyInput)openrouterApiKeyInput.value=k;
-         else if(k.startsWith('AIza')&&geminiApiKeyInput)geminiApiKeyInput.value=k;
-         else if(k.startsWith('sk-')&&deepseekApiKeyInput)deepseekApiKeyInput.value=k;
-       }
-       if(openrouterModelIdInput&&parsed.openrouterModel){
-         const nm=normalizeLegacyOrModel(parsed.openrouterModel);
-         openrouterModelIdInput.value=nm;
-         if(openrouterPresetSelect){
-           const opts=[...openrouterPresetSelect.options].map(o=>o.value);
-           openrouterPresetSelect.value=opts.includes(nm)?nm:'custom';
-         }
-       }
-       if(geminiDirectModelSelect&&parsed.geminiDirectModel){
-         geminiDirectModelSelect.value=parsed.geminiDirectModel;
-       }
-       updateAiProviderRowsVisibility();
-       updateFontPreviewLabel(docFontSizePtInput.value);
-       importSettingsInput.value='';
-       importSettingsWrap.style.display='none';
-       showToast('📥 Backup geladen – bitte noch auf „Speichern & übernehmen“ tippen.');
-     }catch(e){
-       alert('Der Backup-Code konnte nicht gelesen werden. Bitte vollständigen Text einfügen.');
-     }
-   });
- }
 
  async function polishAndTranslateWorkDescWithAI(){
    const creds=getActiveAiCredentials();
@@ -8800,7 +8765,7 @@ function updateFormView(){
  applyDefaultProtoTechnicianIfEmpty();
  applyDefaultLohnwocheNameIfEmpty();
  recalcLohnwocheTotals();
- renderPdfHistory();
+ pruneAllCustomerHistoriesOnce().then(()=>renderPdfHistory());
 
  /* --- Datensicherung / Backup Modul (Lohnwoche & Alle anderen Formulare ohne Fotos) --- */
  (function initFubosolBackupModule(){
@@ -8832,11 +8797,21 @@ function updateFormView(){
      if(!snap||typeof snap!=='object')return snap;
      const slim={};
      for(const k of Object.keys(snap)){
-       if(k==='photos'||k==='photosByForm')continue;
+       if(k==='photos'||k==='photosByForm'||k==='sigImg'||k==='hwSigImg'||k==='amSigImg'||k==='protoSigs')continue;
        slim[k]=snap[k];
      }
      const clone=JSON.parse(JSON.stringify(slim));
      clone.photosByForm={arbeitsbericht:[],heizung_wartung:[],aufmass_material:[]};
+     clone.sigImg='';
+     clone.hwSigImg='';
+     clone.amSigImg='';
+     clone.protoSigs={};
+     if(clone.standaloneAufmassState&&typeof clone.standaloneAufmassState==='object'){
+       clone.standaloneAufmassState.sigImg='';
+     }
+     if(clone.attachedAufmassState&&typeof clone.attachedAufmassState==='object'){
+       clone.attachedAufmassState.sigImg='';
+     }
      return clone;
    }
 
@@ -9037,7 +9012,9 @@ function updateFormView(){
        const entries=Array.isArray(payload.historyEntries)?payload.historyEntries:[];
        for(const entry of entries){
          if(entry&&entry.id){
-           await idbPutEntry(entry);
+           const cleanEntry={...entry};
+           if(cleanEntry.snapshot)cleanEntry.snapshot=stripSignaturesFromSnapshot(cleanEntry.snapshot);
+           await idbPutEntry(cleanEntry);
          }
        }
 
@@ -9069,11 +9046,12 @@ function updateFormView(){
            persistZoomByForm();
          }
          if(payload.draft){
+           const cleanDraft=stripSignaturesFromSnapshot(payload.draft);
            let curLocal={};
            try{curLocal=JSON.parse(localStorage.getItem(STORAGE_KEY)||'{}')}catch(_){}
            const merged={
              ...curLocal,
-             ...payload.draft,
+             ...cleanDraft,
              lwFields:curLocal.lwFields||{},
              lwDaySums:curLocal.lwDaySums||{}
            };
