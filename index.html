@@ -554,7 +554,7 @@ header{width:100%;max-width:100%}
           <b>Android (Chrome):</b> Oben rechts auf die drei Punkte (Menü) → <em>„Zum Startbildschirm hinzufügen“</em>.<br>
           <b>iOS/Apple (Safari):</b> Unten auf das Teilen-Symbol (↑) → <em>„Zum Home-Bildschirm“</em>.</li>
     </ul>
-    <div class="changelog-section" id="changelogHistorySection">
+    <div class="changelog-section" id="changelogHistorySection" style="display:none">
       <div style="display:flex;align-items:center;justify-content:flex-end;gap:8px;flex-wrap:wrap">
         <button type="button" class="reopen-whatsnew-btn" id="reopenWhatsNewBtn">Neuheiten anzeigen</button>
       </div>
@@ -8604,19 +8604,9 @@ function updateFormView(){
  /* --- Neuheiten-Hinweis (einmalig pro Version) + Neuheiten-Karte in der Hilfe --- */
  const APP_VERSION='v1';
  const SEEN_CHANGELOG_KEY='fubosol_seen_changelog_version_v1';
- const RELEASE_NOTES=[
-   {
-     version:'v1',
-     date:'28.11.2026',
-     label:'Basisversion',
-     items:[
-       {icon:'📋',title:'Zwei Formulare in einer App',desc:'Vollständige Unterstützung für Arbeits- und Regiebericht (inkl. Seite 2 und Unterschrift) sowie Lohnwoche / Stundennachweis (6 Tage × 5 Zeilen, automatische Summen und Vektor-PDF).'},
-       {icon:'📷',title:'Fotodokumentation im Arbeitsbericht (2 Fotos pro Seite)',desc:'Fotos per Kamera oder Galerie mit automatischem Datum und Uhrzeit sowie optionalem Kommentar hinzufügen. Im PDF erhält jede Anhangseite den Fubosol-Kopf, Auftraggeber/Baustelle und die Seitenzahl.'},
-       {icon:'🧮',title:'Flüssige Skalierung (− / + in 5-%-Schritten) & klare Tageslinien',desc:'Größenanpassung ohne Springen der Seite, kein vertikales Strecken der Lohnwoche im Hochformat sowie deutliche Trennlinien für alle 6 Tage.'},
-       {icon:'💾',title:'PDF-Historie in IndexedDB & sichere Datumsfelder',desc:'Speicherung der Berichte in IndexedDB ohne 5-MB-Limit, kein Löschen der Unterschrift beim Lohnwoche-Export und kein Konflikt zwischen Kalender und Tastatur.'},
-     ]
-   }
- ];
+ /* Zukünftige Updates hier als Objekte eintragen und APP_VERSION erhöhen (z. B. 'v2'):
+    { version:'v2', date:'TT.MM.JJJJ', label:'Update', items:[{icon:'✨',title:'...',desc:'...'}] } */
+ const RELEASE_NOTES=[];
 
  function renderChangelogInHelp(){
    const sec=document.getElementById('changelogHistorySection');
